@@ -8,6 +8,11 @@ The platform offers typical evidence based behaviour change techniques. It is sp
 This WIKI is a resource to help you navigate and understand the Intervengine Platform, and how it can be used. 
 
 Here are the key resources:
-- Overview of Behaviour Change Techniques. 
-
+- Introduction to Journeys
+- Content & Assets
+- Surveys & PROMs
+- Activities
+- Measures
+- Using Configs to drive the UI
+- 1:1 Coaching
 
