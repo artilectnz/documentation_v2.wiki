@@ -16,4 +16,4 @@ and then we will define the
 
 So lets build a simple Journey using messages. The experience we want to create is:
 
-![Example Journey](https://images.ctfassets.net/40leysf4q6zg/5SjcYaSvCBiVniETMUDoZa/bc5975e09bfb11c9ac6355f95cb3ec65/download__2_.gif)
+![Demo Journey](https://images.ctfassets.net/40leysf4q6zg/5SjcYaSvCBiVniETMUDoZa/cda6e03ed8dabe38c06d62ea226ec012/download__2_.gif)
