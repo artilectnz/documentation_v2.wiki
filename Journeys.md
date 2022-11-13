@@ -1,10 +1,10 @@
 # An overview of building Journeys
 
-A **Journey** is a way of crafting together a series of Interactions. **Interactions** can be messages or App cards.
+A **Journey** is a way of crafting together a series of Interactions. **[Interactions](https://github.com/artilectnz/documentation_v2/wiki/Interactions)** can be messages or App cards.
 
 [Illustration of each]
 
-Interactions are **Triggered** to move from one to another. Journeys branch via a **Pathway**. 
+[Interactions](https://github.com/artilectnz/documentation_v2/wiki/Interactions) are **Triggered** to move from one to another. Journeys branch via a **Pathway**. 
 
 **Triggers** specify what causes the transition (i.e. instant, after a delay, user response, when a condition is satisfied, or an external data 'signal')
 
