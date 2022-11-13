@@ -4,11 +4,11 @@ A **Journey** is a way of crafting together a series of Interactions. **[Interac
 
 [Illustration of each]
 
-[Interactions](https://github.com/artilectnz/documentation_v2/wiki/Interactions) are **Triggered** to move from one to another. Journeys branch via a **Pathway**. 
+[Interactions](https://github.com/artilectnz/documentation_v2/wiki/Interactions) are **Triggered** to move from one to another. Journeys branch via a **[Pathway](https://github.com/artilectnz/documentation_v2/wiki/Pathways)**. 
 
 **Triggers** specify what causes the transition (i.e. instant, after a delay, user response, when a condition is satisfied, or an external data 'signal')
 
-The **Pathway** routes the Journey to its next Interaction, and specifies the content of the Interaction (the message). 
+The **[Pathway](https://github.com/artilectnz/documentation_v2/wiki/Pathways)** routes the Journey to its next Interaction, and specifies the content of the Interaction (the message). 
 
 **Example 1.** A simple, message based Journey. 
 So lets build a simple Journey using messages. The experience we want to create is:
