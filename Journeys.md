@@ -17,3 +17,7 @@ and then we will define the
 So lets build a simple Journey using messages. The experience we want to create is:
 
 ![Demo Journey](https://images.ctfassets.net/40leysf4q6zg/5SjcYaSvCBiVniETMUDoZa/cda6e03ed8dabe38c06d62ea226ec012/download__2_.gif)
+
+Lets start by:
+1. Create a new Journey
+2. Create your first [Interaction](https://github.com/artilectnz/documentation_v2/wiki/Interactions) 
