@@ -1,0 +1,1 @@
+Interactions are steps along a Journey, and define the overall interaction that each participant experiences as they navigate through a Journey. 
