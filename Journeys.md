@@ -20,4 +20,6 @@ So lets build a simple Journey using messages. The experience we want to create 
 
 Lets start by:
 1. Create a new Journey
+![image](https://user-images.githubusercontent.com/94021439/201551313-1604bf5e-5810-45e2-a11f-81a510dc5454.png)
+
 2. Create your first [Interaction](https://github.com/artilectnz/documentation_v2/wiki/Interactions) 
