@@ -2,7 +2,7 @@
 
 Our Journey will be a simple series of messages, with 1 response:
 
-![Example Journey](https://images.ctfassets.net/40leysf4q6zg/GLgCpYdDAJxjwxvPdb6Br/15a64bd2c4c5c65fa59740248db08095/ezgif.com-gif-maker__2_.gif?h=500)
+![Demo Journey](https://images.ctfassets.net/40leysf4q6zg/5SjcYaSvCBiVniETMUDoZa/beab8932009d48ea3f23f78735e85ff6/ezgif.com-gif-maker__6_.gif)
 
 So - to make this happen, we will:
 * Create a new Journey
