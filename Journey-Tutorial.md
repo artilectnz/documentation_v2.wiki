@@ -19,14 +19,20 @@ Lets start by:
 1. Create a new Journey
 ![image](https://user-images.githubusercontent.com/94021439/201551313-1604bf5e-5810-45e2-a11f-81a510dc5454.png)
 
-2. Create your first [Interaction](https://github.com/artilectnz/documentation_v2/wiki/Interactions). Lets name it Interaction 2.
+2. Create your first [Interaction](https://github.com/artilectnz/documentation_v2/wiki/Interactions). Lets name it Interaction 2, and description "How was your day?".
 ![image](https://user-images.githubusercontent.com/94021439/201557274-6dd43451-a526-466d-9976-70083f4b10c8.png)
 
 3. Once your interaction is named, your Journey will look like:
 ![image](https://user-images.githubusercontent.com/94021439/201563942-1ed25393-06e8-4e43-931b-79c76ff97dda.png)
 
-4. Next, lets detail the interaction. Click Add Interaction:
+4. Then Add Interaction 3 and 4. 
+![image](https://user-images.githubusercontent.com/94021439/201566603-4f6a767b-7745-413d-89c0-9bae022297a4.png)
+
+5. Next, lets Detail Interaction 2. Click Add Interaction [Matthew - I think this should be called Add Detail]:
 ![image](https://user-images.githubusercontent.com/94021439/201564200-9baf1d77-9102-4cbe-9d58-74376a4722c0.png)
+
+
+
 
 
 
