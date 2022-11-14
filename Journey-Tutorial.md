@@ -31,8 +31,14 @@ Lets start by:
 
 ![image](https://user-images.githubusercontent.com/94021439/201568789-f7970bac-99e6-43bb-9ba8-493e275e28b5.png)
 
-5. Next, lets detail Interaction 2. Click Add Pathway:
+5. Next, lets detail Interaction 2. Click Add Interaction:
 ![image](https://user-images.githubusercontent.com/94021439/201564200-9baf1d77-9102-4cbe-9d58-74376a4722c0.png)
+
+6. Now, populate the Message, Responses, Channel (to App-Inbox)
+
+![Populating Interaction Details](https://images.ctfassets.net/40leysf4q6zg/6lniJ3AgV2ZiHfIC6hGkhI/6f3b9dd816ffb40e352186ed220edaee/JourneyBuilding.gif)
+
+
 
 
 
