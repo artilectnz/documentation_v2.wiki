@@ -1,6 +1,7 @@
 # This is a tutorial on how to build a simple Journey
 
 Our Journey will consist of a simple series of messages, with 1 response:
+
 ![Journey illustration](https://images.ctfassets.net/40leysf4q6zg/GLgCpYdDAJxjwxvPdb6Br/15a64bd2c4c5c65fa59740248db08095/ezgif.com-gif-maker__2_.gif?h=400)
 
 So - to make this happen, we will:
@@ -18,14 +19,16 @@ Lets start by:
 1. Create a new Journey
 ![image](https://user-images.githubusercontent.com/94021439/201551313-1604bf5e-5810-45e2-a11f-81a510dc5454.png)
 
-2. Create your first [Interaction](https://github.com/artilectnz/documentation_v2/wiki/Interactions) 
+2. Create your first [Interaction](https://github.com/artilectnz/documentation_v2/wiki/Interactions). Lets name it Interaction 2.
 ![image](https://user-images.githubusercontent.com/94021439/201557274-6dd43451-a526-466d-9976-70083f4b10c8.png)
 
 3. Once your interaction is named, your Journey will look like:
 ![image](https://user-images.githubusercontent.com/94021439/201563942-1ed25393-06e8-4e43-931b-79c76ff97dda.png)
 
-4. Next, lets detail the interaction
+4. Next, lets detail the interaction. Click Add Interaction:
 ![image](https://user-images.githubusercontent.com/94021439/201564200-9baf1d77-9102-4cbe-9d58-74376a4722c0.png)
+
+
 
 
 
