@@ -9,7 +9,8 @@ Our Journey will be a simple series of messages, with 1 response:
 So - to make this happen, we will:
 * Create a new Journey
 * Add [Interactions](https://github.com/artilectnz/documentation_v2/wiki/Interactions) 
-* Add in Messages & Responses, and then we will define the 
+* Add in Messages & Responses, 
+and then we will define the 
 * [Pathway](https://github.com/artilectnz/documentation_v2/wiki/Pathways) where the Journey branches at "Good" or "OK" versus "Not great"
 
 
