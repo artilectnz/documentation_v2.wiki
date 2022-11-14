@@ -26,7 +26,7 @@ Lets start by:
 ![image](https://user-images.githubusercontent.com/94021439/201563942-1ed25393-06e8-4e43-931b-79c76ff97dda.png)
 
 4. Then Add Interaction 3 and 4. 
-![image](https://user-images.githubusercontent.com/94021439/201566603-4f6a767b-7745-413d-89c0-9bae022297a4.png)
+![image](https://user-images.githubusercontent.com/94021439/201568789-f7970bac-99e6-43bb-9ba8-493e275e28b5.png)
 
 5. Next, lets Detail Interaction 2. Click Add Interaction [Matthew - I think this should be called Add Detail]:
 ![image](https://user-images.githubusercontent.com/94021439/201564200-9baf1d77-9102-4cbe-9d58-74376a4722c0.png)
