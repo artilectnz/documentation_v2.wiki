@@ -1,8 +1,7 @@
 # This is a tutorial on how to build a simple Journey
 
 Our Journey will be a simple series of messages, with 1 response:
-
-![Demo Journey](https://images.ctfassets.net/40leysf4q6zg/5SjcYaSvCBiVniETMUDoZa/beab8932009d48ea3f23f78735e85ff6/ezgif.com-gif-maker__6_.gif)
+![Journey illustration](https://images.ctfassets.net/40leysf4q6zg/GLgCpYdDAJxjwxvPdb6Br/15a64bd2c4c5c65fa59740248db08095/ezgif.com-gif-maker__2_.gif?h=400)
 
 So - to make this happen, we will:
 * Create a new Journey
@@ -14,7 +13,7 @@ and then we will define the
 
 So lets build a simple Journey using messages. The experience we want to create is:
 
-![Demo Journey](https://images.ctfassets.net/40leysf4q6zg/5SjcYaSvCBiVniETMUDoZa/644ba22e501af7f94eb597bc8a93df64/ezgif.com-gif-maker__5_.gif)
+![Demo Journey](https://images.ctfassets.net/40leysf4q6zg/5SjcYaSvCBiVniETMUDoZa/beab8932009d48ea3f23f78735e85ff6/ezgif.com-gif-maker__6_.gif)
 
 Lets start by:
 1. Create a new Journey
