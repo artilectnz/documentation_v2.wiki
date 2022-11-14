@@ -23,7 +23,7 @@ We suggest you explore each of:
 * Messages and responses
 
 A Journey, illustrated:
-https://images.ctfassets.net/40leysf4q6zg/5SjcYaSvCBiVniETMUDoZa/644ba22e501af7f94eb597bc8a93df64/ezgif.com-gif-maker__5_.gif
+![Journey example:](https://images.ctfassets.net/40leysf4q6zg/5SjcYaSvCBiVniETMUDoZa/644ba22e501af7f94eb597bc8a93df64/ezgif.com-gif-maker__5_.gif)
 
 To create a new Journey:
 ![image](https://user-images.githubusercontent.com/94021439/201554647-fab00b0d-4e9b-4199-9a8a-eb61014d2655.png)
