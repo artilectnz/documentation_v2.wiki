@@ -1,6 +1,4 @@
-# An overview of building Journeys
-
-A **Journey** is a way of crafting together a series of Interactions. **[Interactions](https://github.com/artilectnz/documentation_v2/wiki/Interactions)** can be messages or App cards. For this example, we are going to make a message based Journey. 
+# This is a tutorial on how to build a simple Journey
 
 Our Journey will be a simple series of messages, with 1 response:
 
