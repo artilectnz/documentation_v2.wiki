@@ -38,7 +38,7 @@ Lets start by:
 
 ![Populating Interaction Details](https://images.ctfassets.net/40leysf4q6zg/6lniJ3AgV2ZiHfIC6hGkhI/90da5b36cd28644aa6f89f778db40717/JourneyBuilding.gif)
 
-
+Next, we want to direct the pathway of the "Good" and "OK" responses to Interaction 3, and the "Not Great" response to Interaction 4.  To do that, we are going to create multiple Interactions Details inside interaction 3 - one for each response.
 
 
 
