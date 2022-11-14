@@ -40,8 +40,7 @@ Lets start by:
 
 Next, we want to direct the pathway of the "Good" and "OK" responses to Interaction 3, and the "Not Great" response to Interaction 4.  To do that, we are going to create multiple Interactions Details inside interaction 3 - one for each response.
 
-<img width="1185" alt="image" src="https://user-images.githubusercontent.com/94021439/201757559-f812bb03-46fb-4cb5-a287-e54c079b0493.png">
-
+![image](https://user-images.githubusercontent.com/94021439/201785614-a1533fff-dea2-4227-909f-c1daaf36d2f8.png)
 
 
 
