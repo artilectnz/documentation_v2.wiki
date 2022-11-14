@@ -36,9 +36,7 @@ Lets start by:
 
 6. Now, populate the Message, Responses, Channel (to App-Inbox)
 
-![Populating Interaction Details](https://images.ctfassets.net/40leysf4q6zg/6lniJ3AgV2ZiHfIC6hGkhI/6f3b9dd816ffb40e352186ed220edaee/JourneyBuilding.gif)
-
-
+![Populating Interaction Details](https://images.ctfassets.net/40leysf4q6zg/6lniJ3AgV2ZiHfIC6hGkhI/90da5b36cd28644aa6f89f778db40717/JourneyBuilding.gif)
 
 
 
