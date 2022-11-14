@@ -6,11 +6,10 @@ Our Journey will be a simple series of messages, with 1 response:
 
 ![Example Journey](https://images.ctfassets.net/40leysf4q6zg/GLgCpYdDAJxjwxvPdb6Br/15a64bd2c4c5c65fa59740248db08095/ezgif.com-gif-maker__2_.gif?h=500)
 
-So - to make this happen, we will setup:
-* [Interactions](https://github.com/artilectnz/documentation_v2/wiki/Interactions) 
-* Messages
-* Responses
-and then we will define the 
+So - to make this happen, we will:
+* Create a new Journey
+* Add [Interactions](https://github.com/artilectnz/documentation_v2/wiki/Interactions) 
+* Add in Messages & Responses, and then we will define the 
 * [Pathway](https://github.com/artilectnz/documentation_v2/wiki/Pathways) where the Journey branches at "Good" or "OK" versus "Not great"
 
 
