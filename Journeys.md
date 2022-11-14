@@ -5,14 +5,14 @@ A **Journey** is a way of crafting together a series of **[Interactions](https:/
 Journeys allow Configurators to setup sequences of experiences (we call them interactions), and define what triggers the move from one interaction to the next. The Interactions can be channelled either through a messaging interface, or as cards (or widgets) in the feed section of an App. 
 
 Intervengine let Configurators create rich experiences at each Interaction. These experiences include:
-* sending Content 
+* Content 
 * Surveys or PROMs 
 * Activities (which is a recurring task or action that can be measured)
 
 Journeys progress from one Interaction to the next by way of a Trigger. The Trigger types can include: 
-* time (i.e. instant, a delay, time relative to the interaction immediately prior, or an absolute time since the Journey began)
-* user response 
-* signal 
+* Time (i.e. instant, a delay, time relative to the interaction immediately prior, or an absolute time since the Journey began)
+* User Response 
+* Signal 
 
 Configurators can specify the route a Journey takes, using Pathways. Pathways mean Journeys can branch, depending upon how a participant interacts or behaves.
 
