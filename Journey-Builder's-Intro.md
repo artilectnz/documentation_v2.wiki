@@ -35,3 +35,4 @@ These definitions are illustrated in here:
 
 ![Journey example:](https://images.ctfassets.net/40leysf4q6zg/5SjcYaSvCBiVniETMUDoZa/644ba22e501af7f94eb597bc8a93df64/ezgif.com-gif-maker__5_.gif)
 
+To build your own Journey, try the [Tutorial](https://github.com/artilectnz/documentation_v2/wiki/Journey-Tutorial).
