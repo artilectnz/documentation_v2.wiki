@@ -25,7 +25,7 @@ Lets start by:
 
 3. Once your interaction is named, your Journey will look like:
 
-![image](https://user-images.githubusercontent.com/94021439/201563942-1ed25393-06e8-4e43-931b-79c76ff97dda.png)
+<img width="1238" alt="image" src="https://user-images.githubusercontent.com/94021439/202531065-880ffa41-b30a-458e-a696-5dafbc167401.png">
 
 4. Then Add Interaction 3 and 4. 
 
