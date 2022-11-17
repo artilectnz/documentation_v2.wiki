@@ -2,7 +2,7 @@ OK - we've set this out to suit your style. If you like to learn by doing, start
 
 ## [Tutorial](https://github.com/artilectnz/documentation_v2/wiki/Journey-Tutorial)
 
-If you like to know all the details first, here are the definitions:
+If you prefer the details first, here are the definitions:
 
 ## Journey:
 - A Journey is a series of interactions with a participant, designed to change and improve behaviour. 
