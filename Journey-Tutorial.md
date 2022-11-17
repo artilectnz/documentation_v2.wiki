@@ -21,7 +21,7 @@ Lets start by:
 
 2. Create your first [Interaction](https://github.com/artilectnz/documentation_v2/wiki/Interactions). Lets name it Interaction 2.
 
-![image](https://user-images.githubusercontent.com/94021439/201557274-6dd43451-a526-466d-9976-70083f4b10c8.png)
+<img width="877" alt="image" src="https://user-images.githubusercontent.com/94021439/202531941-a1c7a596-9972-49ae-ab2b-ecd6dd88e357.png">
 
 3. Once your interaction is named, your Journey will look like:
 
