@@ -2,7 +2,11 @@
 
 Our Journey will consist of a simple series of messages, with basic responses. In future tutorials, we are going to add in extra features. Here is an illustration of the Journey we are going to create in this session.
 
-![Journey illustration](https://images.ctfassets.net/40leysf4q6zg/GLgCpYdDAJxjwxvPdb6Br/15a64bd2c4c5c65fa59740248db08095/ezgif.com-gif-maker__2_.gif?h=400)
+![Journey illustration](https://images.ctfassets.net/40leysf4q6zg/GLgCpYdDAJxjwxvPdb6Br/15a64bd2c4c5c65fa59740248db08095/ezgif.com-gif-maker__2_.gif?h=400).
+
+Here is the experience we are trying to create using the Journey Builder. 
+
+![Demo Journey](https://images.ctfassets.net/40leysf4q6zg/5SjcYaSvCBiVniETMUDoZa/beab8932009d48ea3f23f78735e85ff6/ezgif.com-gif-maker__6_.gif)
 
 So - to make this happen, we will:
 * Create a new Journey
@@ -11,9 +15,6 @@ So - to make this happen, we will:
 * Define the [Pathway](https://github.com/artilectnz/documentation_v2/wiki/Pathways) where the Journey branches at ("Good" or "OK" versus "Not great")
 
 
-So lets build a simple Journey using messages. The experience we want to create is:
-
-![Demo Journey](https://images.ctfassets.net/40leysf4q6zg/5SjcYaSvCBiVniETMUDoZa/beab8932009d48ea3f23f78735e85ff6/ezgif.com-gif-maker__6_.gif)
 
 Lets start by:
 1. Create a new Journey
