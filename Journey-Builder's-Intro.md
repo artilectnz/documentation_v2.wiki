@@ -1,6 +1,6 @@
 OK - we've set this out to suit your style. If you like to learn by doing, start with our tutorial:
 
-[Tutorial](https://github.com/artilectnz/documentation_v2/wiki/Journey-Tutorial)
+## [Tutorial](https://github.com/artilectnz/documentation_v2/wiki/Journey-Tutorial)
 
 If you like to know all the details first, here are the definitions:
 
