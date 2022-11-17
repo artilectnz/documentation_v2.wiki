@@ -1,6 +1,6 @@
 # This is a tutorial on how to build a simple Journey
 
-Our Journey will consist of a simple series of messages, with 1 response:
+Our Journey will consist of a simple series of messages, with basic responses. In future tutorials, we are going to add in extra features. Here is an illustration of the Journey we are going to create in this session.
 
 ![Journey illustration](https://images.ctfassets.net/40leysf4q6zg/GLgCpYdDAJxjwxvPdb6Br/15a64bd2c4c5c65fa59740248db08095/ezgif.com-gif-maker__2_.gif?h=400)
 
