@@ -31,3 +31,7 @@ The channel in which the Interaction should be presented to a participant, i.e. 
 ### Timeouts
 - We don't want a Journey to stop at one interaction, if the conditions of that interaction are never met. Therefore we can set timeouts, that either prompt the interaction another time, or, after a specified number of retries, causes the interaction to move to the next interaction via the specified pathway. 
 
+These definitions are illustrated in here:
+
+![Journey example:](https://images.ctfassets.net/40leysf4q6zg/5SjcYaSvCBiVniETMUDoZa/644ba22e501af7f94eb597bc8a93df64/ezgif.com-gif-maker__5_.gif)
+
