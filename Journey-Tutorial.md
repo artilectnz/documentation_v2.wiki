@@ -31,14 +31,14 @@ Lets start by:
 
 ![image](https://user-images.githubusercontent.com/94021439/201568789-f7970bac-99e6-43bb-9ba8-493e275e28b5.png)
 
-5. Next, lets detail Interaction 2. Click Add Interaction:
+5. Next, lets detail Interaction 2. Click Add Detail:
 <img width="685" alt="image" src="https://user-images.githubusercontent.com/94021439/202530809-3d0def24-0544-4aa3-9def-d467451b05b1.png">
 
-6. Now, populate the Message, Responses, Channel (to App-Inbox)
+6. The job now is to populate the Message, the Responses, and the Channel, which we want to go to the App-Inbox.
 
 ![Populating Interaction Details](https://images.ctfassets.net/40leysf4q6zg/6lniJ3AgV2ZiHfIC6hGkhI/90da5b36cd28644aa6f89f778db40717/JourneyBuilding.gif)
 
-Next, we want to direct the pathway of the "Good" and "OK" responses to Interaction 3, and the "Not Great" response to Interaction 4.  To do that, we are going to create multiple Interactions Details inside interaction 3 - one for each response.
+Great. Next, we want to direct the pathway of the "Good" and "OK" responses to Interaction 3, and the "Not Great" response to Interaction 4.  To do that, we are going to create multiple Interactions Details inside interaction 3 - one for each response.
 
 ![image](https://user-images.githubusercontent.com/94021439/201785614-a1533fff-dea2-4227-909f-c1daaf36d2f8.png)
 
