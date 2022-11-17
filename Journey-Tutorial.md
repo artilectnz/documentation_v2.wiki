@@ -43,7 +43,12 @@ Great. Next, we want to direct the pathway of the "Good" and "OK" responses to I
 
 <img width="1219" alt="image" src="https://user-images.githubusercontent.com/94021439/202533348-38bee389-4a45-44aa-b2da-32384f8efdb4.png">
 
+There you have it - you've built your first Journey.
 
+In tutorial 2, we're going to introduce you to attachments as a means to enrich your Journey with:
+- Content
+- Action plans, and
+- Surveys
 
 
 
