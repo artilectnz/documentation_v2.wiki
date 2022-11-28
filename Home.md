@@ -8,6 +8,6 @@ The platform offers typical evidence based behaviour change techniques. It is sp
 This WIKI is a resource to help you navigate and understand the Intervengine Platform, and how it can be used. 
 
 We've made it so you can navigate based on your role. Click the link that suits you:
-- [Journey Builders](https://github.com/artilectnz/documentation_v2/wiki/Journey-Builder's-Intro)
+- [Journey Builders](https://github.com/artilectnz/documentation_v2/wiki/Journey-Builder)
 - Coaches
 - Developers
