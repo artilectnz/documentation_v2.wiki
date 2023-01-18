@@ -23,7 +23,16 @@ Activity Plans are prompts for participants to complete and record an activity. 
 ### Activity with a categorical measure
 ![Activity with a categorical measure](https://images.ctfassets.net/40leysf4q6zg/35TMZiibOQ4ngaN65s7zrL/82fb7a366a8b52c0a40de089824ccfd9/RPReplay_Final1673996318.gif?h=400)
 
+In every case, and activity can be rescheduled by a participant:
 
+![Reschedule an activity](https://images.ctfassets.net/40leysf4q6zg/68o2AK0o8VMpzswjpIsdJs/37488b11975670dc03a16a9c425a6715/RPReplay_Final1673993826.gif?h=400)
+
+## Participants can receive content, sent directly by a coach.
+
+Content can be embedded
+
+
+Or content can be links out to external content
 
 
 
