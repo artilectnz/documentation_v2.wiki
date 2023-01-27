@@ -11,3 +11,6 @@ We've made it so you can navigate based on what you want to do. Click the link t
 - [Build Content](https://github.com/artilectnz/documentation_v2/wiki/Building-Content)
 - [Build Journeys](https://github.com/artilectnz/documentation_v2/wiki/Journey-Builder)
 - [Add Surveys](https://github.com/artilectnz/documentation_v2/wiki/Surveys)
+
+The features of the platform are built to create participant experiences. A sample of those experiences are illustrated here:
+- 
