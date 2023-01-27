@@ -9,5 +9,5 @@ This WIKI is a resource to help you navigate and understand the Intervengine Pla
 
 We've made it so you can navigate based on what you want to do. Click the link that suits you:
 - [Build Content](https://github.com/artilectnz/documentation_v2/wiki/Building-Content)
-- [Journey Builders](https://github.com/artilectnz/documentation_v2/wiki/Journey-Builder)
+- [Build Journeys](https://github.com/artilectnz/documentation_v2/wiki/Journey-Builder)
 - [Add Surveys](https://github.com/artilectnz/documentation_v2/wiki/Surveys)
