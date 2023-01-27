@@ -12,3 +12,4 @@ We've made it so you can navigate based on what you want to do. Click the link t
 - [Journey Builders](https://github.com/artilectnz/documentation_v2/wiki/Journey-Builder)
 - Coaches
 - Developers
+- Add surveys[Add Surveys](https://github.com/artilectnz/documentation_v2/wiki/Surveys)
