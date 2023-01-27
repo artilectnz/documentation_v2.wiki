@@ -13,4 +13,4 @@ We've made it so you can navigate based on what you want to do. Click the link t
 - [Add Surveys](https://github.com/artilectnz/documentation_v2/wiki/Surveys)
 
 The features of the platform are built to create participant experiences. A sample of those experiences are illustrated here:
-https://github.com/artilectnz/documentation_v2/wiki/Participant-Experience
+- [Participant experiences](https://github.com/artilectnz/documentation_v2/wiki/Participant-Experience)
