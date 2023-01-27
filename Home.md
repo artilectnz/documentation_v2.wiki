@@ -1,4 +1,4 @@
-# Welcome to the Intervengine wiki!
+# Welcome to the Intervengine wiki
 
 ## Intervengine Explained
 Intervengine is platform for building and delivering Interventions (often as a Journey).  It is intended to support App Developers or Enterprises with patient (or employee) engagement, in order to improve health and wellbeing outcomes. 
