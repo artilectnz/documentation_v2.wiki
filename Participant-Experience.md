@@ -29,10 +29,10 @@ In every case, an activity can be rescheduled by a participant (by clicking on t
 
 ## Participants can receive content, sent directly by a coach.
 
-Content can be embedded
+![Content example](https://images.ctfassets.net/40leysf4q6zg/1va2eYbuObRVS7lA9qih4f/741755610464f977bfef499bb2b95a1b/ezgif.com-gif-maker__12_.gif)
 
+## Participants can receive a survey sent directly by a coach.
 
-Or content can be links out to external content
 
 
 
