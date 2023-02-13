@@ -32,6 +32,11 @@ In every case, an activity can be rescheduled by a participant (by clicking on t
 
 ![Survey](https://images.ctfassets.net/40leysf4q6zg/6Oxt9nEO9zyMcxo7GukW6T/00406f50c6b786565235e534245e0ecc/ezgif.com-video-to-gif.gif?h=400)
 
+## Participants can view their progress 
 
+![View progress](https://images.ctfassets.net/40leysf4q6zg/29FMwwYEeK8021GEx6hvWC/e2a0ec91b05de17beb5e54120e3e1b81/Website_Progress.jpg?h=400)
 
+## Participants can review previous content through the Content Library
+
+![Content Library](https://images.ctfassets.net/40leysf4q6zg/2vYQiGpTf8au79Mp6myzPB/75c339275a056e20a39e5e41329645fa/ezgif.com-video-to-gif__1_.gif?h=400)
 
