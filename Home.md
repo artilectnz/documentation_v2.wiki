@@ -1,9 +1,9 @@
 # Welcome to the Intervengine wiki
 
 ## Intervengine Explained
-Intervengine is platform for building and delivering Interventions (often as a Journey).  It is intended to support App Developers or Enterprises with patient (or employee) engagement, in order to improve health and wellbeing outcomes. 
+Intervengine is platform for building and delivering Interventions (often as a Journey).  It is intended to support App Developers or Enterprises with patient or employee engagement, in order to improve health and wellbeing outcomes. From here on in we will talk about the people being coached as **participants**.
 
-The platform offers typical evidence based behaviour change techniques. It is specifically intended to give you the capability to deliver adaptive interventions, i.e. those that adapt and recognises a participant's behaviour.
+The platform offers evidence based behaviour change techniques. It is specifically intended to give you the capability to deliver adaptive interventions, i.e. those that adapt and recognises a participant's behaviour or beliefs.
 
 This WIKI is a resource to help you navigate and understand the Intervengine Platform, and how it can be used. 
 
@@ -11,6 +11,7 @@ We've made it so you can navigate based on what you want to do. Click the link t
 - [Build Content](https://github.com/artilectnz/documentation_v2/wiki/Building-Content)
 - [Build Journeys](https://github.com/artilectnz/documentation_v2/wiki/Journey-Builder)
 - [Add Surveys](https://github.com/artilectnz/documentation_v2/wiki/Surveys)
+- Add Activities
 
-The features of the platform are built to create participant experiences. A sample of those experiences are illustrated here:
+The features of the platform are built to create participant experiences. Those experiences are illustrated here:
 - [Participant experiences](https://github.com/artilectnz/documentation_v2/wiki/Participant-Experience)
