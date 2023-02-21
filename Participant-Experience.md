@@ -5,8 +5,11 @@ There are 3 key types of experiences that are delivered into the feed:
 - Content
 - Surveys (PROMs/PREMs)
 
-## Action Planning (Activity Planning)
-Action (Activity) Plans are prompts for participants to complete and record an activity. Participants receive a reminder notification at the specified time of day. Activities can have different measure types: Yes/No / Numeric / Numeric range (slider) / Multiple Categories / Freetext. Here are examples:
+## Activities
+Activities are prompts for participants to complete and record an activity. Participants receive a reminder notification at the specified time of day. Activities can have different measure types: Yes/No / Numeric / Numeric range (slider) / Multiple Categories / Freetext. Here are examples:
+
+## Activity Plans
+![Activities, when embedded in a Journey, can be sent to a participant for them to schedule. ](https://images.ctfassets.net/40leysf4q6zg/5V5qNNSoZaLWOGOVpi7CUq/0fccde7e9489f305a17a87380f259371/ezgif.com-video-to-gif__3_.gif?h=400)
 
 ### Activity with a Yes / No measure
 ![Activity with a Yes / No measure ](https://images.ctfassets.net/40leysf4q6zg/F6Y3IBaTypN0aHowUOWeQ/1e26f3aae80a8e9a53b669fed9df6b1c/RPReplay_Final1673993794.gif?h=400)
