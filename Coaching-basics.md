@@ -20,9 +20,7 @@ Then, specify the duration of the action plan (using the end date), and the freq
 ![image](https://user-images.githubusercontent.com/94021439/225118270-9989428e-21ac-420f-b15e-92b67b1abe5b.png)
 
 
-
-
-## Providing helpful content:
+## Providing content:
 
 You can send a participant content to read and review, by clicking 
 ![image](https://user-images.githubusercontent.com/94021439/225118642-d753334f-ed21-4e2e-a2d4-55df5203b277.png)
@@ -33,6 +31,10 @@ Last, you can specify how the card will look in App (which is inherited if you c
 
 ## Assessment & PROMs:
 
+Once again, the wizard walks you through prescribing a PROM or survey to a participant. 
+
+**Stage 1.** Pick a survey (either directly, or via a card (template). If you pick a card, the card design will be inherited. 
+Stage 2. Specify whether the Survey/PROM is one off or recurrent. 
 
 
 ## Prescribing Journeys:
