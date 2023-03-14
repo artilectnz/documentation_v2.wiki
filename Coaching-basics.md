@@ -15,7 +15,7 @@ To do this, choose a card (a pre-built template), or an Activity. These activiti
 
 Then, specify the duration of the action plan (using the end date), and the frequency of the action (which days, which time(s) of day)
 
-Stage 3 of the wizard asks you to configure how it will look in the participants App. If you chose a card, this will all appear by default as it it inherits the card properties. Otherwise, you can configure what image will appear in the card, and the words that will appear on the activity card.
+**Stage 3** of the wizard asks you to configure how it will look in the participants App. If you chose a card, this will all appear by default as it it inherits the card properties. Otherwise, you can configure what image will appear in the card, and the words that will appear on the activity card.
 
 ![image](https://user-images.githubusercontent.com/94021439/225118270-9989428e-21ac-420f-b15e-92b67b1abe5b.png)
 
