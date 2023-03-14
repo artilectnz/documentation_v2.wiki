@@ -22,7 +22,20 @@ Stage 3 of the wizard asks you to configure how it will look in the participants
 
 
 
+## Providing helpful content:
 
+You can send a participant content to read and review, by clicking 
+![image](https://user-images.githubusercontent.com/94021439/225118642-d753334f-ed21-4e2e-a2d4-55df5203b277.png)
+
+Once again, the wizard walks you through the process of adding content. Start by picking a card (a template of how content will be previewed in App), or picking the content directly (which will require you to specify how the card will look in App). 
+Next, do you want to send the content once only, or have it recur (typically its once only)
+Last, you can specify how the card will look in App (which is inherited if you chose a card in stage 1 of the wizard)
+
+## Assessment & PROMs:
+
+
+
+## Prescribing Journeys:
 
 
 
@@ -32,8 +45,3 @@ Stage 3 of the wizard asks you to configure how it will look in the participants
 
 ## Chat:
 
-## Providing helpful content:
-
-## Assessment & PROMs:
-
-## Prescribing Journeys:
