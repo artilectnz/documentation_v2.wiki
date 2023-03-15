@@ -20,7 +20,7 @@ Then, specify the duration of the action plan (using the end date), and the freq
 ![image](https://user-images.githubusercontent.com/94021439/225118270-9989428e-21ac-420f-b15e-92b67b1abe5b.png)
 
 
-## Providing content:
+## Send content to a participant:
 
 You can send a participant content to read and review, by clicking 
 ![image](https://user-images.githubusercontent.com/94021439/225118642-d753334f-ed21-4e2e-a2d4-55df5203b277.png)
@@ -29,7 +29,7 @@ Once again, the wizard walks you through the process of adding content. Start by
 Next, do you want to send the content once only, or have it recur (typically its once only)
 Last, you can specify how the card will look in App (which is inherited if you chose a card in stage 1 of the wizard)
 
-## Assessment & PROMs:
+## Send PROMs / Survey to a participant:
 
 Once again, the wizard walks you through prescribing a PROM or survey to a participant. 
 
