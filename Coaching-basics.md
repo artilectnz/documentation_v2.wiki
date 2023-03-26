@@ -11,6 +11,7 @@ Action planning is a corner stone tool for coaches to work with participants. It
 To do this, choose a card (a pre-built template), or an Activity. These activities define how the action will be measured, and describe the type of activity the participant wants to complete.
 
 **Stage 2** of the wizard asks you to specify the recurrence of the activity. Most activities recur - to do this slide the one-off control to off:
+
 ![image](https://user-images.githubusercontent.com/94021439/225117173-af4edb46-63ed-4f30-95de-6501fd89bde3.png)
 
 Then, specify the duration of the action plan (using the end date), and the frequency of the action (which days, which time(s) of day)
@@ -31,7 +32,7 @@ Last, you can specify how the card will look in App (which is inherited if you c
 
 ## Send PROMs / Survey to a participant:
 
-Once again, the wizard walks you through prescribing a PROM or survey to a participant. 
+The wizard walks you through prescribing a PROM or survey to a participant. 
 
 **Stage 1.** Pick a survey (either directly, or via a card (template). If you pick a card, the card design will be inherited. 
 **Stage 2.** Specify whether the Survey/PROM is one off or recurrent. If recurrent, use the end date to specify the duration, and pick days of week, times of day to specify recurrence. 
