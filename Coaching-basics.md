@@ -46,7 +46,8 @@ The wizard walks you through prescribing a PROM or survey to a participant.
 ![image](https://user-images.githubusercontent.com/94021439/227812853-21cf957a-fbd5-45ec-ae04-e0db8b1b4c34.png)
 
 To prescribe a Journey, click the Add Journey Button. To start the Journey for the participant, click on the 3 dots, and 'Start'.
-![image](https://user-images.githubusercontent.com/94021439/227812940-266b57ff-8c5b-4aac-8b50-3811445ede07.png)
+
+![image](https://user-images.githubusercontent.com/94021439/227813757-85904a9c-8462-4724-9763-d1e4c85971b7.png)
 
 
 ## Review self monitoring:
