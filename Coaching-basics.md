@@ -34,6 +34,8 @@ Last, you can specify how the card will look in App (which is inherited if you c
 
 The wizard walks you through prescribing a PROM or survey to a participant. 
 
+![image](https://user-images.githubusercontent.com/94021439/227813556-c89f407f-992d-488f-9d82-e5639c815372.png)
+
 **Stage 1.** Pick a survey (either directly, or via a card (template). If you pick a card, the card design will be inherited. 
 **Stage 2.** Specify whether the Survey/PROM is one off or recurrent. If recurrent, use the end date to specify the duration, and pick days of week, times of day to specify recurrence. 
 
