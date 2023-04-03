@@ -3,8 +3,8 @@
 Plan | Features | Price
 -- | -- | --
 Free Trial | Portal, rate limited API, no support | Free for 60 days
-Research | Portal, Pukeko App, no API | $99/month
-Pro | Portal, API, Events (Rudderstack), basic support | $299/month
+Research | Portal, Pukeko App, no API | $/month
+Pro | Portal, API, Events (Rudderstack), basic support | $/month
 Enterprise | Portal, Groups, API, Events (Rudderstack), SDK, extended support, SLA | $999/month
 Add Ons | Health data (Sahha), Auth integrations (Pro only), Reporting (BigQuery), Pukeko App, Whitelabel App | Varies
 
