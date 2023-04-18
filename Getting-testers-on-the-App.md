@@ -22,5 +22,6 @@ In short:
 ![Tester email](https://images.ctfassets.net/40leysf4q6zg/EwsFrF2UmO4FigJgBloqb/03b9410b40487a59ae89b7238821afeb/Tester_Email.png?h=250)
 (i.e. a search on Firebase typically finds it)
 6. From there, go to App Distribution - and download and then install the latest build:
+
 ![App Distribution](https://images.ctfassets.net/40leysf4q6zg/7pYk2zNieUtoBtjvqfdz4M/c7eb9c35e23ac65c0281e82614b70919/AppDistribution.jpeg?h=350)
 
