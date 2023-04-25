@@ -13,7 +13,7 @@ We've made it so you can navigate based on what you want to do. Click the link t
 - Add Activities
 so that you can
 - [Build Journeys](https://github.com/artilectnz/documentation_v2/wiki/Journey-Builder)
-- [Do coaching] (https://github.com/artilectnz/documentation_v2/wiki/Coaching-basics)
+- [Do Coaching](https://github.com/artilectnz/documentation_v2/wiki/Coaching-basics)
 
 The features of the platform are built to create participant experiences. Those experiences are illustrated here:
 - [Participant experiences](https://github.com/artilectnz/documentation_v2/wiki/Participant-Experience)
