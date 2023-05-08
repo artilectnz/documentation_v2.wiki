@@ -11,7 +11,6 @@ We've made it so you can navigate based on what you want to do. Click the link t
 - [Build Content](https://github.com/artilectnz/documentation_v2/wiki/Building-Content)
 - [Add Surveys or PROMs](https://github.com/artilectnz/documentation_v2/wiki/Surveys)
 - Add Activities & Measures
-so that you can
 - [Build Journeys](https://github.com/artilectnz/documentation_v2/wiki/Journey-Builder)
 - [Do Coaching](https://github.com/artilectnz/documentation_v2/wiki/Coaching-basics)
 
