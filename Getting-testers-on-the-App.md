@@ -20,7 +20,7 @@ In short:
 4. Once it is installed, we get a note to say that the person has installed Firebase. We then have to rebuild the App, with their device ID's added to the tester list. 
 5. We then redistribute the build of App, and your team get an email from us to notify them that the build is available. The email looks like this:
 
-![Tester email](https://images.ctfassets.net/40leysf4q6zg/EwsFrF2UmO4FigJgBloqb/03b9410b40487a59ae89b7238821afeb/Tester_Email.png?h=250)
+![Tester email](https://images.ctfassets.net/40leysf4q6zg/EwsFrF2UmO4FigJgBloqb/5d4204f94e504ccdbd9d3776354a1f7f/TesterEmail.png?h=250)
 (i.e. a search on Firebase typically finds it)
 6. From there, go to App Distribution - and download and then install the latest build:
 
