@@ -27,10 +27,15 @@ Client should provide all font files if custom typography is required. Otherwise
 
 Client may choose to use different fonts for header texts (e.g. headings, title) vs normal texts. This distinction is supported.
 
-## Landing screen 
-(shown in first app start, can be used as mini tutorial or intro to the app/product). Client may choose to provide images and texts to be used in the landing screens. If nothing is provided, we can disable the landing screen.
+## Splash screen 
 
-Landing (splash) screens should be at the following resolution:
+[Splash screen](https://images.ctfassets.net/40leysf4q6zg/22N3g9cVvGzS7RJ8Yxicem/76dc72c2b49524045f1353bbfe9e9c81/IMG_8184.jpg?h=500)
+
+Welcome screens 
+Shown in first app start, can be used as mini tutorial or intro to the app/product. Client may choose to provide images and text to be used in the landing screens. If nothing is provided, we can disable the landing screen. We suggest that text is overlaid by us (as text) rather than embedded in the image. 
+![image](https://github.com/artilectnz/documentation_v2/assets/94021439/34d9d788-f707-4fb3-950b-da339e6454fc)
+
+Welcome screens should be provided to Artilect at the following resolution:
 
 320x480px
 480x800px
