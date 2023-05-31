@@ -29,6 +29,8 @@ Client may choose to use different fonts for header texts (e.g. headings, title)
 
 ## Splash screen 
 
+The splash screen (illustrated below) is what is seen when the app is first loaded. It is usually only visibly temporarily, until the App is resolved & loaded. 
+
 ![Splash screen](https://images.ctfassets.net/40leysf4q6zg/22N3g9cVvGzS7RJ8Yxicem/76dc72c2b49524045f1353bbfe9e9c81/IMG_8184.jpg?h=500)
 
 Welcome screens 
