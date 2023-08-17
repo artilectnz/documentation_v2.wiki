@@ -21,8 +21,12 @@ Next, add text
 which brings up the text editor. The text editor uses markdown formatting:
 ![image](https://github.com/artilectnz/documentation_v2/assets/94021439/4e4a5840-1140-4c95-988a-3b51d877163a)
 
-Now, lets bring in some text:
+Now, lets bring in some text: (in my case I have copied and pasted this in. Beware if you are copying from Word, as word has surprising control characters which often don't render well in markdown).
 ![image](https://github.com/artilectnz/documentation_v2/assets/94021439/04e9d7bf-96bb-4643-8740-40656f51c30e)
 
 Which you can format with these controls: bold, italicise, bullet point, insert links, underline, use headings, tables etc. 
+
+Lastly, we might want to introduce an image. Images are a type of asset. Other assets include audio and video. 
+![image](https://github.com/artilectnz/documentation_v2/assets/94021439/01c0f59d-3568-430a-b78e-1a1d3940a164)
+
 
