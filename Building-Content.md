@@ -13,7 +13,7 @@ Navigate to Content > Create Content
 
 Once there, add section
 ![image](https://github.com/artilectnz/documentation_v2/assets/94021439/003d99b4-f54d-41e7-a013-03788a62ba8d)
-You can label your section (Page 1 or The Cause of Poor Sleep). The section name is for your benefit, and does not appear in the content.
+You can label your section (Page 1 or The Cause of Poor Sleep). The section name is for your benefit, and does not appear in the content. Each section corresponds to a page of content (in Mobile or web app).
 
 Next, add text
 ![image](https://github.com/artilectnz/documentation_v2/assets/94021439/d9b7aa85-d803-41ee-926d-9810b028c425)
