@@ -18,7 +18,14 @@ Setting up a card is a wizard, comprising 4 steps.  **Step 1: Card Details**
 ![image](https://github.com/artilectnz/documentation_v2/assets/94021439/03daa233-776b-445d-8f3d-c420d37e56e1)
 
 In this step you are specifying: 
-Name. Description. 
+Name. Description. And adding any Tags (we will cover groups later).
+
+**Step 2. Attachments.**
+Attachments allow you to specify what sits 'behind' the card. Content, Content from an external link, a Survey or PROM, or an activity. I.e. when you action the card, what do you get to. In this case, we are accessing the content Positive Reappraisal is a coping strategy.
+![image](https://github.com/artilectnz/documentation_v2/assets/94021439/3faa16ef-e5fa-40ba-848f-34302235007f)
+
+
+
 
 
 
