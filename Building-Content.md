@@ -43,6 +43,6 @@ You're just about there - one last task: Publish. When you're content is ready t
 
 ![image](https://github.com/artilectnz/documentation_v2/assets/94021439/90e11196-d63e-403d-8fc0-5d4da786adb1)
 
-
+You're done - go practice and become a content maestro!
 
 
