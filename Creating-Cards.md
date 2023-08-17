@@ -12,4 +12,5 @@ Cards > Create
 ![image](https://github.com/artilectnz/documentation_v2/assets/94021439/a1d649e8-ac38-497d-b305-e66e1dc80179)
 
 The card controls are illustrated below:
-![image](https://github.com/artilectnz/documentation_v2/assets/94021439/b9903112-08e4-4fad-909d-a7273fe48cf9)
+![image](https://github.com/artilectnz/documentation_v2/assets/94021439/f52906af-0a5f-4115-bf40-0c25ae96b345)
+
