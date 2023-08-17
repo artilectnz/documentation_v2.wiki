@@ -36,5 +36,13 @@ You can either:
 - Or, create a new asset (by typing in a name that you know to be unique)
 ![image](https://github.com/artilectnz/documentation_v2/assets/94021439/d25d0616-752c-4a81-b2a1-cb7cb61181f3)
 
+When you're done, your draft content includes images (or other assets). You can re-order these (within sections) by dragging and dropping on the 6 dots.
+![image](https://github.com/artilectnz/documentation_v2/assets/94021439/7aeed21c-5d21-4ed4-a228-5bfaef186977)
+
+You're just about there - one last task: Publish. When you're content is ready to go, you need to publish it so it is accessible to your App or web app. 
+
+![image](https://github.com/artilectnz/documentation_v2/assets/94021439/90e11196-d63e-403d-8fc0-5d4da786adb1)
+
+
 
 
