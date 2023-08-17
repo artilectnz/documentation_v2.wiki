@@ -1,8 +1,7 @@
 
 Video Tutorial on the Basics of Adding Content
 
-[Video Tutorial](https://www.loom.com/share/0de57dc5608a4f26a6a4578a3cbbe971)
-https://www.loom.com/share/0de57dc5608a4f26a6a4578a3cbbe971
+https://www.loom.com/share/31a4d1e437fd440cb2f4a7e90e74f4b1?sid=9cf6e2b0-a706-4355-8051-ac6c9e9bfebf
 
 A key part of building content is adding in assets:
 [Adding Assets](https://github.com/artilectnz/documentation_v2/wiki/Adding-Assets)
