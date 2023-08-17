@@ -14,3 +14,11 @@ Cards > Create
 The card controls are illustrated below:
 ![image](https://github.com/artilectnz/documentation_v2/assets/94021439/f52906af-0a5f-4115-bf40-0c25ae96b345)
 
+Setting up a card is a wizard, comprising 4 steps.  **Step 1: Card Details**
+![image](https://github.com/artilectnz/documentation_v2/assets/94021439/03daa233-776b-445d-8f3d-c420d37e56e1)
+
+In this step you are specifying: 
+Name. Description. 
+
+
+
