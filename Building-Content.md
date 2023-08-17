@@ -45,6 +45,6 @@ You're just about there - one last task: Publish. When you're content is ready t
 
 You're done - go practice and become a content maestro!
 
-Want to build your confidence?  Check out our tutorial video
+Want to build your confidence?  Check out our tutorial [video](https://github.com/artilectnz/documentation_v2/wiki/Building-Content-Tutorial)
 
 
