@@ -29,4 +29,12 @@ Which you can format with these controls: bold, italicise, bullet point, insert 
 Lastly, we might want to introduce an image. Images are a type of asset. Other assets include audio and video. 
 ![image](https://github.com/artilectnz/documentation_v2/assets/94021439/01c0f59d-3568-430a-b78e-1a1d3940a164)
 
+You can either:
+- Pick an asset you have already loaded,
+![image](https://github.com/artilectnz/documentation_v2/assets/94021439/679a9892-0935-453d-9598-fa65c4aa0556)
+
+- Or, create a new asset (by typing in a name that you know to be unique)
+![image](https://github.com/artilectnz/documentation_v2/assets/94021439/d25d0616-752c-4a81-b2a1-cb7cb61181f3)
+
+
 
