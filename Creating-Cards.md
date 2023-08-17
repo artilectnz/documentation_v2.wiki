@@ -1,6 +1,6 @@
 # Creating Cards
 
-Once you have created your content, your next job is to design how it will be presented in App. To do this, you need to create a card. A card controls how your content will be previewed in App. This includes design factors like:
+Once you have created your content, or a PROM, or Activity, your next job is to design how it will be presented in App. To do this, you need to create a card. A card controls how your content/activity/PROM will be previewed in App. This includes design factors like:
 - Imagery
 - Size
 - Button labels
@@ -14,7 +14,7 @@ Cards > Create
 The card controls are illustrated below:
 ![image](https://github.com/artilectnz/documentation_v2/assets/94021439/f52906af-0a5f-4115-bf40-0c25ae96b345)
 
-Setting up a card is a wizard, comprising 4 steps.  **Step 1: Card Details**
+**Step 1. Card Details.** Setting up a card is a wizard, comprising 4 steps.  
 ![image](https://github.com/artilectnz/documentation_v2/assets/94021439/03daa233-776b-445d-8f3d-c420d37e56e1)
 
 In this step you are specifying: 
