@@ -1,10 +1,6 @@
 # This is a tutorial on how to build a simple Journey
 
-Our Journey will consist of a simple series of messages, with basic responses. In future tutorials, we are going to add in extra features. Here is an illustration of the Journey we are going to create in this session.
-
-![Journey illustration](https://images.ctfassets.net/40leysf4q6zg/GLgCpYdDAJxjwxvPdb6Br/15a64bd2c4c5c65fa59740248db08095/ezgif.com-gif-maker__2_.gif?h=400).
-
-Here is the experience we are trying to create using the Journey Builder. 
+Our Journey will consist of a simple series of cards, timed over a week. Here is an illustration of the Journey we are going to create in this session.
 
 ![Demo Journey](https://images.ctfassets.net/40leysf4q6zg/5SjcYaSvCBiVniETMUDoZa/beab8932009d48ea3f23f78735e85ff6/ezgif.com-gif-maker__6_.gif)
 
