@@ -17,8 +17,19 @@ Transitions define:
 - The trigger which drives the move from Interaction A to B (eg time passing, or a response, or a signal)
 - The experience which is served to the participant
 
+### From--> To
 Lets explore how you setup a transition. Firstly, we define its start and end point
 ![image](https://github.com/artilectnz/documentation_v2/assets/94021439/1703924e-da1e-46ec-9d46-0ea454ae2647)
+
+### Trigger
+What Triggers a move to the next Interaction? Options include:
+- Instant
+- Time passing (i.e. 1 day, 1 minute, 2 weeks)
+- Time since the Journey began
+- The response from the previous Interaction (i.e. "Yes", "No", etc)
+- A signal. Signals can be simple, like "Was this content Read", or "Activity was completed" 
+
+This could be a response i.e. participant replies "Yes", it could simply be time passing i.e. after 10 seconds, it could the results on an answer to a questionnaire i.e. answer to question 3 >=5, it could be from a signal from inside our outside the system. 
 
 These experiences can occur in a number of different channels: in App message, or a card in the App feed, SMS etc.  Interactions can be configured in numerous ways to tailor the experience for the participant. The configuration parameters are:
 
@@ -34,8 +45,7 @@ The channel in which the Interaction should be presented to a participant, i.e. 
 ### Attachment(s)
 - 'Attachments' to the interaction, which allow even more interactivity. Attachments include: content, action plans, surveys, questionnaires, PROMs and others.
 
-### Trigger
-- What Triggers a move to the next interaction. This could be a response i.e. participant replies "Yes", it could simply be time passing i.e. after 10 seconds, it could the results on an answer to a questionnaire i.e. answer to question 3 >=5, it could be from a signal from inside our outside the system. 
+
 
 ### Pathway(s)
 - What Pathway the Interaction should go down, depending upon conditions set in the trigger
