@@ -9,10 +9,10 @@ Or, if you prefer the details first, here are the definitions:
 
 ![image](https://github.com/artilectnz/documentation_v2/assets/94021439/be953299-185e-4c06-bbec-14700e0f7581)
  
-## Interactions:
+### Interactions:
 Interactions are a label for an experience served to a participant. They contain transitions, and it is transitions which define the experience we want to create for a participant.
 
-## Transitions:
+### Transitions:
 
 Transitions define:
 - Which interaction an experience starts at, and where it goes to next
