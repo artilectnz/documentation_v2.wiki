@@ -35,22 +35,15 @@ This could be a response i.e. participant replies "Yes", it could simply be time
 
 These experiences can occur in a number of different channels: in App message, or a card in the App feed, SMS etc.  Interactions can be configured in numerous ways to tailor the experience for the participant. The configuration parameters are:
 
-### Channel
-The channel in which the Interaction should be presented to a participant, i.e. in-App feed, App inbox, Web feed, SMS, MS Teams card or similar
+##Intervention
 
-### Message Content 
-- What message is sent with the interaction. 
+The intervention is how we specify the experience the participant receives. There a numerous was in which we can define the experience, including:
+- what is presented to the participant: Content / Activity / Survey or PROM or Journey
+- how it is presented: as a card in the App feed, as a message (either in App feed, or in App inbox), SMS, email
+- who receives it, the participant, or the coach
 
-### Response(s)
-- What responses are offered to that message (so that the message becomes interactive - a conversation)
+![image](https://github.com/artilectnz/documentation_v2/assets/94021439/29d61ca1-7700-4e09-a756-a57c95d8b99b)
 
-### Attachment(s)
-- 'Attachments' to the interaction, which allow even more interactivity. Attachments include: content, action plans, surveys, questionnaires, PROMs and others.
-
-
-
-### Pathway(s)
-- What Pathway the Interaction should go down, depending upon conditions set in the trigger
 
 ### Timeouts
 - We don't want a Journey to stop at one interaction, if the conditions of that interaction are never met. Therefore we can set timeouts, that either prompt the interaction another time, or, after a specified number of retries, causes the interaction to move to the next interaction via the specified pathway. 
