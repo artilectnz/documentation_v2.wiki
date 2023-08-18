@@ -26,8 +26,11 @@ What Triggers a move to the next Interaction? Options include:
 - Instant
 - Time passing (i.e. 1 day, 1 minute, 2 weeks)
 - Time since the Journey began
-- The response from the previous Interaction (i.e. "Yes", "No", etc)
+- The response from the previous Interaction (i.e. "Good", "OK", "Not great" etc.)
 - A signal. Signals can be simple, like "Was this content Read", or "Activity was completed" 
+
+This illustrates a response based trigger, where we would set up a transition for each response
+![image](https://github.com/artilectnz/documentation_v2/assets/94021439/cd9f1b25-be6d-433e-aacd-b73c46e6cd71)
 
 This could be a response i.e. participant replies "Yes", it could simply be time passing i.e. after 10 seconds, it could the results on an answer to a questionnaire i.e. answer to question 3 >=5, it could be from a signal from inside our outside the system. 
 
