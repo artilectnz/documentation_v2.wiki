@@ -8,7 +8,7 @@ Or, if you prefer the details first, here are the definitions:
 - A Journey is a series of interactions with a participant, designed to change and improve behaviour. 
  
 ## Interactions:
-Interactions are the discrete experience served to a participant. These experiences can occur in a number of different channels (in App message, or a card in the App feed, SMS etc.  Interactions can be configured in numerous ways to tailor the experience for the participant. The configuration parameters are:
+Interactions are the discrete experience served to a participant. These experiences can occur in a number of different channels: in App message, or a card in the App feed, SMS etc.  Interactions can be configured in numerous ways to tailor the experience for the participant. The configuration parameters are:
 
 ### Channel
 The channel in which the Interaction should be presented to a participant, i.e. in-App feed, App inbox, Web feed, SMS, MS Teams card or similar
