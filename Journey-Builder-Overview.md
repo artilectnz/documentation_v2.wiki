@@ -5,7 +5,7 @@ OK - we've set this out to suit your style. If you like to learn by doing, start
 Or, if you prefer the details first, here are the definitions:
 
 ## Journey:
-- A Journey is a series of interactions with a participant, designed to change and improve behaviour. 
+- A Journey is a series of interactions with a participant, connected by transitions.  
 
 ![image](https://github.com/artilectnz/documentation_v2/assets/94021439/be953299-185e-4c06-bbec-14700e0f7581)
  
