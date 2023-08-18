@@ -6,6 +6,7 @@ Our Journey will consist of a simple series of cards, timed over a week. Here is
 
 So - to make this happen, we will:
 * Create a new Journey
+![image](https://github.com/artilectnz/documentation_v2/assets/94021439/e76aae99-50be-4f19-931c-76cc4fbd4f60)
 
 * Add [Interactions](https://github.com/artilectnz/documentation_v2/wiki/Interactions) 
 ![image](https://github.com/artilectnz/documentation_v2/assets/94021439/d2a6931b-eeff-4412-879e-32677b1dc39a)
@@ -19,7 +20,6 @@ So - to make this happen, we will:
 
 Lets start by:
 1. Create a new Journey
-![image](https://user-images.githubusercontent.com/94021439/201551313-1604bf5e-5810-45e2-a11f-81a510dc5454.png)
 
 2. Create your first [Interactions](https://github.com/artilectnz/documentation_v2/wiki/Interactions). Lets label them 10, 20, 30, 40
 
