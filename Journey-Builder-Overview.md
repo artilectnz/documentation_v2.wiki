@@ -18,7 +18,7 @@ Transitions define:
 - The experience which is served to the participant
 
 Lets explore how you setup a transition. Firstly, we define its start and end point
-![image](https://github.com/artilectnz/documentation_v2/assets/94021439/b680f98c-bd70-4b30-9317-2bee6ad3043b)
+![image](https://github.com/artilectnz/documentation_v2/assets/94021439/1703924e-da1e-46ec-9d46-0ea454ae2647)
 
 These experiences can occur in a number of different channels: in App message, or a card in the App feed, SMS etc.  Interactions can be configured in numerous ways to tailor the experience for the participant. The configuration parameters are:
 
