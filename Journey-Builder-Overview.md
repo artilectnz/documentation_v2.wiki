@@ -8,7 +8,19 @@ Or, if you prefer the details first, here are the definitions:
 - A Journey is a series of interactions with a participant, designed to change and improve behaviour. 
  
 ## Interactions:
-Interactions are the discrete experience served to a participant. These experiences can occur in a number of different channels: in App message, or a card in the App feed, SMS etc.  Interactions can be configured in numerous ways to tailor the experience for the participant. The configuration parameters are:
+Interactions are a label for an experience served to a participant. They contain transitions, and it is transitions which define the experience we want to create for a participant.
+
+## Transitions:
+
+Transitions define:
+- Which interaction an experience starts at, and where it goes to next
+- The trigger which drives the move from Interaction A to B (eg time passing, or a response, or a signal)
+- The experience which is served to the participant
+
+Lets explore how you setup a transition. Firstly, we define its start and end point
+![image](https://github.com/artilectnz/documentation_v2/assets/94021439/b680f98c-bd70-4b30-9317-2bee6ad3043b)
+
+These experiences can occur in a number of different channels: in App message, or a card in the App feed, SMS etc.  Interactions can be configured in numerous ways to tailor the experience for the participant. The configuration parameters are:
 
 ### Channel
 The channel in which the Interaction should be presented to a participant, i.e. in-App feed, App inbox, Web feed, SMS, MS Teams card or similar
