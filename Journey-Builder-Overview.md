@@ -12,9 +12,7 @@ Or, if you prefer the details first, here are the definitions:
 ### Interactions:
 Interactions are a label for an experience served to a participant. They contain transitions, and it is transitions which define the experience we want to create for a participant.
 
-### Transitions:
-
-Transitions define:
+**Transitions** define:
 - Which interaction an experience starts at, and where it goes to next
 - The trigger which drives the move from Interaction A to B (eg time passing, or a response, or a signal)
 - The experience which is served to the participant
