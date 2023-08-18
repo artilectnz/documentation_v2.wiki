@@ -17,11 +17,11 @@ Interactions are a label for an experience served to a participant. They contain
 - The trigger which drives the move from Interaction A to B (eg time passing, or a response, or a signal)
 - The experience which is served to the participant
 
-### From--> To
+**From--> To**
 Lets explore how you setup a transition. Firstly, we define its start and end point
 ![image](https://github.com/artilectnz/documentation_v2/assets/94021439/1703924e-da1e-46ec-9d46-0ea454ae2647)
 
-### Trigger
+**Trigger**
 What Triggers a move to the next Interaction? Options include:
 - Instant
 - Time passing (i.e. 1 day, 1 minute, 2 weeks)
