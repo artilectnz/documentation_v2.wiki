@@ -47,4 +47,4 @@ You're done - go practice and become a content maestro!
 
 Want to build your confidence?  Check out our tutorial [video](https://github.com/artilectnz/documentation_v2/wiki/Building-Content-Tutorial)
 
-
+Want to know what to do next?  [Creating Cards](https://github.com/artilectnz/documentation_v2/wiki/Creating-Cards) gets your Content into your App
