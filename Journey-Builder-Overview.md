@@ -32,9 +32,8 @@ What Triggers a move to the next Interaction? Options include:
 This illustrates a response based trigger, where we would set up a transition for each response
 ![image](https://github.com/artilectnz/documentation_v2/assets/94021439/cd9f1b25-be6d-433e-aacd-b73c46e6cd71)
 
-This could be a response i.e. participant replies "Yes", it could simply be time passing i.e. after 10 seconds, it could the results on an answer to a questionnaire i.e. answer to question 3 >=5, it could be from a signal from inside our outside the system. 
-
-These experiences can occur in a number of different channels: in App message, or a card in the App feed, SMS etc.  Interactions can be configured in numerous ways to tailor the experience for the participant. The configuration parameters are:
+In the case below, we have setup 3 transitions, where "Good" and "OK" route to Interaction 30, and "Not Great" routes to Interaction 40
+![image](https://github.com/artilectnz/documentation_v2/assets/94021439/033826fd-f6c4-4cf6-a450-5478c7c592a9)
 
 ##Intervention
 
@@ -45,11 +44,7 @@ The intervention is how we specify the experience the participant receives. Ther
 
 ![image](https://github.com/artilectnz/documentation_v2/assets/94021439/29d61ca1-7700-4e09-a756-a57c95d8b99b)
 
-
-### Timeouts
-- We don't want a Journey to stop at one interaction, if the conditions of that interaction are never met. Therefore we can set timeouts, that either prompt the interaction another time, or, after a specified number of retries, causes the interaction to move to the next interaction via the specified pathway. 
-
-These definitions are illustrated in here:
+Here is an example Journey we are going to explore in a tutorial:
 
 ![Journey example:](https://images.ctfassets.net/40leysf4q6zg/5SjcYaSvCBiVniETMUDoZa/644ba22e501af7f94eb597bc8a93df64/ezgif.com-gif-maker__5_.gif)
 
