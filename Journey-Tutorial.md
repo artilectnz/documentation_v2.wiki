@@ -29,7 +29,12 @@ Lets start by:
 Great. Next, we want to direct the pathway of the "Good" and "OK" responses to Interaction 30, and the "Not Great" response to Interaction 40.  To do that, we are going to create multiple Interactions Details inside interaction 20 - one for each response.
 ![image](https://github.com/artilectnz/documentation_v2/assets/94021439/f588e846-b5a3-462f-b65d-7aa4643bac14)
 
-There you have it - you've built your first Journey.
+Once done, your Journey should look like:
+![image](https://github.com/artilectnz/documentation_v2/assets/94021439/0f814ddb-ec70-4436-b949-3b83b8ecc4ba)
+
+There you have it - you've built your first Journey.  The graph view should look something like this (once you have sorted it):
+![image](https://github.com/artilectnz/documentation_v2/assets/94021439/1204806c-b8d4-44a3-a267-c02d8910cb3f)
+
 
 In tutorial 2, we're going to introduce you to attachments as a means to enrich your Journey with:
 - Content
