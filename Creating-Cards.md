@@ -1,5 +1,7 @@
 # Creating Cards
 
+Cards show a preview of Content / Activities / PROMs on the feed page of your App.
+
 Once you have created your content, or a PROM, or Activity, your next job is to design how it will be presented in App. To do this, you need to create a card. A card controls how your content/activity/PROM will be previewed in App. This includes design factors like:
 - Imagery
 - Size
