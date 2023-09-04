@@ -6,6 +6,9 @@ PARTICIPANT_CREATED
 PARTICIPANT_SIGNED_UP
 PARTICIPANT_CONSENTED
 
+![image](https://github.com/artilectnz/documentation_v2/assets/94021439/b7807f05-37b5-4731-b17c-c9db85f7fa5d)
+
+
 Lets explore each signal:
 PARTICIPANT_CREATED: This occurs when a coach creates a new participant.
 PARTICIPANT_SIGNED_UP: This occurs when a participant registers themselves via the App
