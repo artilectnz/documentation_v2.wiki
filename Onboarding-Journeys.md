@@ -3,7 +3,9 @@ When participants are onboarded, you can customise the process and the messaging
 There are hard-coded signals that can be used to drive the onboarding process. The key signals are:
 
 PARTICIPANT_CREATED
+
 PARTICIPANT_SIGNED_UP
+
 PARTICIPANT_CONSENTED
 
 ![image](https://github.com/artilectnz/documentation_v2/assets/94021439/b7807f05-37b5-4731-b17c-c9db85f7fa5d)
