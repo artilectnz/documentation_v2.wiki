@@ -50,7 +50,7 @@ To prescribe a Journey, click the Add Journey Button. To start the Journey for t
 ![image](https://user-images.githubusercontent.com/94021439/227813757-85904a9c-8462-4724-9763-d1e4c85971b7.png)
 
 
-##How to delete a participant
+## How to delete a participant
 
 https://github.com/artilectnz/documentation_v2/assets/94021439/ac9379d8-5f3b-4f69-8a50-a2a6a4697cf0
 
