@@ -1,6 +1,7 @@
 As a coach, there are a number of key features you can use to support coaching:
 
-![image](https://user-images.githubusercontent.com/94021439/225115832-3f0dd2a1-df20-4e2b-8c9c-d608d21f66fd.png)
+![image](https://github.com/artilectnz/documentation_v2/assets/94021439/70d4f096-3f76-4839-9a36-ee73e8783962)
+
 
 ## Action planning:
 Action planning is a corner stone tool for coaches to work with participants. It allows both parties to agree on the plan of action for the  participant. In turn this creates prompts (reminders) for the participant, and the ability to record to outcome of the action plan (i.e. for it to be measured). 
