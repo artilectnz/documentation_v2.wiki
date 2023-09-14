@@ -25,7 +25,7 @@ Then, specify the duration of the action plan (using the end date), and the freq
 
 You can send a participant content to read and review, by clicking 
 
-![image](https://user-images.githubusercontent.com/94021439/227813599-eb861378-f9b9-440d-b39a-e8c8b23324ce.png)
+![image](https://github.com/artilectnz/documentation_v2/assets/94021439/db34c54f-9694-4fa2-8b5c-d135131b9a40)
 
 Once again, the wizard walks you through the process of adding content. Start by picking a card (a template of how content will be previewed in App), or picking the content directly (which will require you to specify how the card will look in App). 
 Next, do you want to send the content once only, or have it recur (typically its once only)
