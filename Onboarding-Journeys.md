@@ -28,7 +28,11 @@ The flow for this Journey might typically look like:
 
 2. A participant registers themselves.
 
-
+The flow for this Journey might typically look like:
+- Participant creates profile with phone number
+- Acknowledges consent
+- Verify their account by entering the SMS verification
+- When user account is verified, the start of a sub-journey: 'Welcome' Journey is auto-triggered
 
 
 
