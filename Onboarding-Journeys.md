@@ -28,32 +28,9 @@ The flow for this Journey might typically look like:
 
 2. A participant registers themselves.
 
-the flow for this Journey might typically look like:
 
 
 
 
 
-Just for the clarification, it is not expected to trigger the subjourney on PARTICIPANT_CREATED event since it was mostly created from the portal or external party without the user's consent. so it does not guarantee that the user has been fully registered and ready to use the app at this stage.
 
-so you may need to add a new interaction for waiting for the PARTICIPANT_COSENTED event to trigger the subjourney
-
-I will make sure this works as expected because I haven't fully tested it yet and let you know
-
-Hamish Franklin, 54 min
-
-OK - will do. Does PARTICIPANT_CONSENTED have to come after the PARTICIPANT_SIGNED_UP - or should we just be listening for the CONSENTED signal?  Maybe if you illustrate, I can follow. Thanks Andy
-
-Andy Yoo, 52 min
-
-PARTICIPANT_SIGNED_UP event can be considered to include the PARTICIPANT_CONSENTED implicitly because the user has signed up and not able to do so without consenting the t &c
-
-and PARTICIPANT_CREATED should be followed by PARTICIPANT_COSENTED (optionally)
-
-Andy Yoo, 49 min
-, Edited
-the general workflow can be 1. a coach set up a new user from the portal 2. PARTICIPANT_CREATED event is issued and send the Welcome email or SMS with the links to the user.3. a user receives the email or sms and click the link to download the app and completes the registration by consenting the t & c 4. PARTICIPANT_CONSENTED event is fired and triggers the follow-up process.
-
-Andy Yoo, 46 min
-
-This is the ideal workflow in general but still totally up to the client's requirements.
