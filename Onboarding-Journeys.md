@@ -20,7 +20,7 @@ Now, lets look at some typical onboarding Journeys.
 
 1. A participant is added by a Coach. 
 
-The flow for this Journey might typically look like:
+The flow for this process might typically look like:
 - Coach adds participant details
 - Send an email to the participant with a link to create their password (provided they have an email address)
 - Wait for consent
@@ -28,7 +28,7 @@ The flow for this Journey might typically look like:
 
 2. A participant registers themselves.
 
-The flow for this Journey might typically look like:
+The flow for this process might typically look like:
 - Participant creates profile with phone number
 - Acknowledges consent
 - Verify their account by entering the SMS verification
