@@ -43,7 +43,7 @@ You're just about there: Publish. When you're content is ready to go, you need t
 
 ![image](https://github.com/artilectnz/documentation_v2/assets/94021439/90e11196-d63e-403d-8fc0-5d4da786adb1)
 
-Once there, you've got one last task - create a card so you can specify how content will be previewed in App.
+Once there, you've got one last task - [create a card](https://github.com/artilectnz/documentation_v2/wiki/Creating-Cards) so you can specify how content will be previewed in App.
 
 ![image](https://github.com/artilectnz/documentation_v2/assets/94021439/2f1ce69a-24e9-44ff-bdbb-6a86f6a3a1d1)
 
