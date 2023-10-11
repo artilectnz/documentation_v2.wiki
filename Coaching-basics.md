@@ -6,10 +6,10 @@ As a coach, there are a number of key features you can use to support coaching:
 ## Action planning:
 Action planning is a corner stone tool for coaches to work with participants. It allows both parties to agree on the plan of action for the  participant. In turn this creates prompts (reminders) for the participant, and the ability to record to outcome of the action plan (i.e. for it to be measured). 
 
-**Stage 1** To add an activity (action plan), work through the wizard. The first step ask you to specify the action:
-![image](https://user-images.githubusercontent.com/94021439/225116383-7a7bf6be-91b0-4c08-92ee-8603d0a96b74.png)
+**Stage 1** To add an activity (action plan), first specify the actvity (which you will need to preconfigure):
+![image](https://github.com/artilectnz/documentation_v2/assets/94021439/bc15ba7a-c02c-432d-9900-f5b11b0e7a22)
 
-To do this, choose a card (a pre-built template), or an Activity. These activities define how the action will be measured, and describe the type of activity the participant wants to complete.
+To do this, choose an Activity. These activities define how the action will be measured, and describe the type of activity the participant wants to complete.
 
 **Stage 2** of the wizard asks you to specify the recurrence of the activity. Most activities recur - to do this slide the one-off control to off:
 
