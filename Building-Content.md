@@ -39,9 +39,13 @@ You can either:
 When you're done, your draft content includes images (or other assets). You can re-order these (within sections) by dragging and dropping on the 6 dots.
 ![image](https://github.com/artilectnz/documentation_v2/assets/94021439/7aeed21c-5d21-4ed4-a228-5bfaef186977)
 
-You're just about there - one last task: Publish. When you're content is ready to go, you need to publish it so it is accessible to your App or web app. 
+You're just about there: Publish. When you're content is ready to go, you need to publish it so it is accessible to your App or web app. 
 
 ![image](https://github.com/artilectnz/documentation_v2/assets/94021439/90e11196-d63e-403d-8fc0-5d4da786adb1)
+
+Once there, you've got one last task - create a card so you can specify how content will be previewed in App.
+
+![image](https://github.com/artilectnz/documentation_v2/assets/94021439/2f1ce69a-24e9-44ff-bdbb-6a86f6a3a1d1)
 
 You're done - go practice and become a content maestro!
 
