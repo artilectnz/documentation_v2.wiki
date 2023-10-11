@@ -33,17 +33,17 @@ Last, you can specify how the card will look in App
 
 ## Send PROMs / Survey to a participant:
 
-The wizard walks you through prescribing a PROM or survey to a participant. 
+![image](https://github.com/artilectnz/documentation_v2/assets/94021439/4825345b-161b-480b-a4a1-9fdb042da191)
 
-![image](https://user-images.githubusercontent.com/94021439/227813556-c89f407f-992d-488f-9d82-e5639c815372.png)
-
-**Stage 1.** Pick a survey (either directly, or via a card (template). If you pick a card, the card design will be inherited. 
+**Stage 1.** Pick a survey card (template). 
 **Stage 2.** Specify whether the Survey/PROM is one off or recurrent. If recurrent, use the end date to specify the duration, and pick days of week, times of day to specify recurrence. 
+
+![image](https://github.com/artilectnz/documentation_v2/assets/94021439/1d160064-59d2-49e3-baa3-a187b69ee79e)
 
 
 ## Prescribing Journeys:
 
-![image](https://user-images.githubusercontent.com/94021439/227812853-21cf957a-fbd5-45ec-ae04-e0db8b1b4c34.png)
+![image](https://github.com/artilectnz/documentation_v2/assets/94021439/56b78b3a-202c-41bb-b611-629f64bdafcc)
 
 To prescribe a Journey, click the Add Journey Button. To start the Journey for the participant, click on the 3 dots, and 'Start'.
 
