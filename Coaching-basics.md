@@ -25,11 +25,11 @@ Then, specify the duration of the action plan (using the end date), and the freq
 
 You can send a participant content to read and review, by clicking 
 
-![image](https://github.com/artilectnz/documentation_v2/assets/94021439/db34c54f-9694-4fa2-8b5c-d135131b9a40)
+![image](https://github.com/artilectnz/documentation_v2/assets/94021439/3e9d4c4c-62fe-4262-9b8c-d8e661af656e)
 
-Once again, the wizard walks you through the process of adding content. Start by picking a card (a template of how content will be previewed in App), or picking the content directly (which will require you to specify how the card will look in App). 
+Start by picking a card (a template of how content will be previewed in App), or picking the content directly (which will require you to specify how the card will look in App). 
 Next, do you want to send the content once only, or have it recur (typically its once only)
-Last, you can specify how the card will look in App (which is inherited if you chose a card in stage 1 of the wizard)
+Last, you can specify how the card will look in App 
 
 ## Send PROMs / Survey to a participant:
 
