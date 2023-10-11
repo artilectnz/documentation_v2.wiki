@@ -11,16 +11,15 @@ Action planning is a corner stone tool for coaches to work with participants. It
 
 To do this, choose an Activity. These activities define how the action will be measured, and describe the type of activity the participant wants to complete.
 
-**Stage 2** of the wizard asks you to specify the recurrence of the activity. Most activities recur - to do this slide the one-off control to off:
+**Stage 2** Specify the recurrence of the activity. Most activities recur - to do this slide the one-off control to off:
 
-![image](https://user-images.githubusercontent.com/94021439/225117173-af4edb46-63ed-4f30-95de-6501fd89bde3.png)
+![image](https://github.com/artilectnz/documentation_v2/assets/94021439/ee2fde0c-581b-4e18-828f-64e0d4e193e6)
 
 Then, specify the duration of the action plan (using the end date), and the frequency of the action (which days, which time(s) of day)
 
 **Stage 3** of the wizard asks you to configure how it will look in the participants App. If you chose a card, this will all appear by default as it it inherits the card properties. Otherwise, you can configure what image will appear in the card, and the words that will appear on the activity card.
 
-![image](https://user-images.githubusercontent.com/94021439/225118270-9989428e-21ac-420f-b15e-92b67b1abe5b.png)
-
+![image](https://github.com/artilectnz/documentation_v2/assets/94021439/f73a62fb-c0ee-4b97-bf25-ebca1e6a1670)
 
 ## Send content to a participant:
 
