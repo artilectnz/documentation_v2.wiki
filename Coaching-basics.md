@@ -1,6 +1,6 @@
 As a coach, there are a number of key features you can use to support coaching:
 
-![image](https://github.com/artilectnz/documentation_v2/assets/94021439/70d4f096-3f76-4839-9a36-ee73e8783962)
+![image](https://github.com/artilectnz/documentation_v2/assets/94021439/cc2850ad-4fa9-4d31-9bc1-56c391b0dee3)
 
 
 ## Action planning:
