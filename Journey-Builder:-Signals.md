@@ -13,7 +13,7 @@ In the case of patient education, or learning material, it often makes sense to 
 
 The syntax for interpreting whether content has been read is:
 
-CODE == "CONTENT_READ" && IDENTIFIER == "30" 
+CODE == "CONTENT_READ" && IDENTIFIER == "30"    [All CODES and keywords should always be in UPPPER CASE]
 
 The identifier is the Unique ID of the card (the card which, when read, triggers the next intervention), i.e. the card shown in the intervention immediately prior.  
 
