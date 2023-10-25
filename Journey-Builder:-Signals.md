@@ -36,7 +36,7 @@ As seen in the illustration, the synxtax is:
 
 code == "ACTIVITY_REPORTED" && identifier == "164" && scores < 50
 
-where identifier is the card ID is 164 (see the URL below to determine card ID)
+where identifier is the card ID = 164 (see the URL below, when you open a card the ID is in the URL)
 
 ![image](https://github.com/artilectnz/documentation_v2/assets/94021439/b7c3a777-236d-4d01-a248-28edd599943f)
 
