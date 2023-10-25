@@ -17,7 +17,14 @@ code == "CONTENT_READ" && identifier == "30"    [All keywords should always be i
 
 The identifier is the Unique ID of the card (the card which, when read, triggers the next intervention), i.e. the card shown in the intervention immediately prior.  
 
+### 2. ACTIVITY use case.
 
+The ACTIVITY_REPORTED keyword is used to 'listen' for an activity, and the values passed as a result of the activity. Typical activities can have numeric values, categoric values, boolean values, or text input.  Where you might use this is for assessing whether a medicine/supplement was "Taken" or "Missed" and tailor feedback appropriately. Or whether an exercise was Completed or Not. 
+
+The syntax for listening for an activity is:
+
+code == "ACTIVITY_REPORTED" && identifier == "62" && values.COGNITIVE_DEFUSION == "mostly"
+where identifier is the card ID, values.measure_name (in caps) specifies the measure you are listening for, and =="variable" is the value that drives the next intervention.
 
 ### 3. SCORES use case.
 
