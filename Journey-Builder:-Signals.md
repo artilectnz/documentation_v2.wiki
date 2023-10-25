@@ -18,3 +18,17 @@ CODE == "CONTENT_READ" && IDENTIFIER == "30"    [All CODES and keywords should a
 The identifier is the Unique ID of the card (the card which, when read, triggers the next intervention), i.e. the card shown in the intervention immediately prior.  
 
 2. SCORES use case.
+
+The scores syntax is demonstrated following using the WHO5 survey instrument. In this situation, the intervention varies depending upon the score from the WHO5 questionnaire. 
+
+![image](https://github.com/artilectnz/documentation_v2/assets/94021439/85ca24d1-857a-4c69-b7d4-e3bb93cf84cb)
+
+As seen in the illustration, the synxtax is:
+
+code == "ACTIVITY_REPORTED" && identifier == "164" && scores < 50
+
+where identifier is the card ID is 164 (see the URL below to determine card ID)
+
+![image](https://github.com/artilectnz/documentation_v2/assets/94021439/b7c3a777-236d-4d01-a248-28edd599943f)
+
+
