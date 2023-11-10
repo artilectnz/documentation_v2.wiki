@@ -17,7 +17,7 @@ To do this, choose an Activity. These activities define how the action will be m
 
 Then, specify the duration of the action plan (using the end date), and the frequency of the action (which days, which time(s) of day)
 
-**Stage 3** of the wizard asks you to configure how it will look in the participants App. If you chose a card, this will all appear by default as it it inherits the card properties. Otherwise, you can configure what image will appear in the card, and the words that will appear on the activity card.
+**Stage 3** asks you to configure how it will look in the participants App. If you chose a card, this will all appear by default as it it inherits the card properties. Otherwise, you can configure what image will appear in the card, and the words that will appear on the activity card.
 
 ![image](https://github.com/artilectnz/documentation_v2/assets/94021439/f73a62fb-c0ee-4b97-bf25-ebca1e6a1670)
 
