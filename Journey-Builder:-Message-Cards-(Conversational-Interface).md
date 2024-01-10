@@ -6,7 +6,7 @@ While cards drive response, sometimes you want to engage with the customer in su
 
 Message cards allow this experience:
 
-![](https://images.ctfassets.net/40leysf4q6zg/5ifu2WeANdnmH6v8JfARRk/a03b697bf5d30afa4e0ce91d5c77a4ba/Website_Conversation_Diabetes.gif)
+![Website_Conversation_Diabetes (1)](https://github.com/artilectnz/documentation_v2/assets/94021439/3e981cdb-313d-4a5a-8e7b-135cf40163ec)
 
 Message cards allow:
 - a card to be sent to the feed page
@@ -15,7 +15,7 @@ Message cards allow:
 - cards to be shown in the conversational interface
 - activities to be shown directly in the conversational interface, see illustration below:
 
-![](https://images.ctfassets.net/40leysf4q6zg/7FL1LvelF2EpaXEdo2H5bJ/69d6ec82aa7aa9f77a1d1982cc1be41e/RPReplay_Final1704857564-ezgif.com-video-to-gif-converter.gif)
+![RPReplay_Final1704857564-ezgif com-video-to-gif-converter (1)](https://github.com/artilectnz/documentation_v2/assets/94021439/10148d71-a08d-4136-8a77-1df24cd33cef)
 
 ## How to configure message feed cards
 
