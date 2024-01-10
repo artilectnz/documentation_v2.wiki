@@ -6,7 +6,7 @@ While cards drive response, sometimes you want to engage with the customer in su
 
 Message cards allow this experience:
 
-![Conversational interface](https://images.ctfassets.net/40leysf4q6zg/5ifu2WeANdnmH6v8JfARRk/a03b697bf5d30afa4e0ce91d5c77a4ba/Website_Conversation_Diabetes.gif)
+![](https://images.ctfassets.net/40leysf4q6zg/5ifu2WeANdnmH6v8JfARRk/a03b697bf5d30afa4e0ce91d5c77a4ba/Website_Conversation_Diabetes.gif)
 
 Message cards allow:
 - a card to be sent to the feed page
