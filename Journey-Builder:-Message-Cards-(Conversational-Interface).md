@@ -15,7 +15,7 @@ Message cards allow:
 - cards to be shown in the conversational interface
 - activities to be shown directly in the conversational interface, see illustration below:
 
-https://images.ctfassets.net/40leysf4q6zg/7FL1LvelF2EpaXEdo2H5bJ/69d6ec82aa7aa9f77a1d1982cc1be41e/RPReplay_Final1704857564-ezgif.com-video-to-gif-converter.gif
+![](https://images.ctfassets.net/40leysf4q6zg/7FL1LvelF2EpaXEdo2H5bJ/69d6ec82aa7aa9f77a1d1982cc1be41e/RPReplay_Final1704857564-ezgif.com-video-to-gif-converter.gif)
 
 ## How to configure message feed cards
 
