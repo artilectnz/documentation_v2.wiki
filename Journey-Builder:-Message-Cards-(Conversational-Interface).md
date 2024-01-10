@@ -35,6 +35,15 @@ Card Feed messages will:
 - will show up as a card on the feed
 - offer up response options (as illustrated above, when the participant is asked if they would like to complete the Questionnaire)
 
+### Logical branching 
+
+Logical branching can be introduced based on differing responses, as illustrated below. 
+
+![image](https://github.com/artilectnz/documentation_v2/assets/94021439/198ad5ae-f386-4fc9-9f33-0455a4a24650)
+
+Simply choose the response option in the Trigger, and pick from the responses in the previous Intervention.
+![image](https://github.com/artilectnz/documentation_v2/assets/94021439/591fbaa4-0882-4988-a605-9d8da66752f1)
+
 
 
 
