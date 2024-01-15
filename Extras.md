@@ -48,5 +48,10 @@ And then enter the extra (in the case below add notes)
 
 ![image](https://github.com/artilectnz/documentation_v2/assets/94021439/5b8aba40-2681-4ca0-88f3-c715680e2aa9)
 
+Coaches can review extras through the portal. The example below shows that the portal presents extra values over time.
+
+![image](https://github.com/artilectnz/documentation_v2/assets/94021439/8c496d72-8c48-4f2b-9076-d6c25a03b008)
+
+
 
 
