@@ -38,7 +38,7 @@ Hidden means that data in the extra is not shown in the portal.
 **Read only**
 Read only means that any data in the extra cannot be edited
 
-### Adding an extra against a participant
+### Adding an Extra against a participant
 
 To add an extra against a participant navigate to PARTICIPANTS > PARTICIPANT > EXTRA > ADD EXTRA
 
