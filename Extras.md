@@ -38,3 +38,15 @@ Hidden means that data in the extra is not shown in the portal.
 **Read only**
 Read only means that any data in the extra cannot be edited
 
+### Adding an extra against a participant
+
+To add an extra against a participant navigate to PARTICIPANTS > PARTICIPANT > EXTRA > ADD EXTRA
+
+![image](https://github.com/artilectnz/documentation_v2/assets/94021439/d4588a88-2f95-4207-8067-0d491a30eddb)
+
+And then enter the extra (in the case below add notes)
+
+![image](https://github.com/artilectnz/documentation_v2/assets/94021439/5b8aba40-2681-4ca0-88f3-c715680e2aa9)
+
+
+
