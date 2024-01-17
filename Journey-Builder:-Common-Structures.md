@@ -24,6 +24,15 @@ Lets see what that looks like in the Journey Builder:
 ### 2. Branching.
 Common use case: You want the participant to make a choice between multiple paths in a Journey
 
+For example you would like to offer a Participant a choice between two different paths PATH_A and PATH_B
+In order for the Participant to go down one path or another we need to get feedback from the Participant, this can be done many different ways, for example:
+- Activities
+> Response based
+> Query Based
+- Content
+> Signals
+- Messaging
+
 
 ### 3. Subjourneys.
 Common use case: You want to split a Journey into multiple smaller parts 
