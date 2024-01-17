@@ -47,6 +47,9 @@ Therefore if the content is read within one day of it being sent the Participant
 ### 3. Subjourneys.
 Common use case: You want to split a Journey into multiple smaller parts 
 
+In order to compartmentalise different parts of a Journey it is good practice to create multiple smaller Journeys rather than one large one.
+But doing this means that you need to be able to start one Journey from another Journey.
+We can do this via attaching one Journey onto a Transition.
 
 ### 4. Advanced Subjourneys - Asking if a participant would like to enrol.
 Common use case: You want a Participant to have autonomy over if they continue with a Journey 
