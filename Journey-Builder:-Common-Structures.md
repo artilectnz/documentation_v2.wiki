@@ -24,15 +24,19 @@ Lets see what that looks like in the Journey Builder:
 ### 2. Branching.
 Common use case: You want the participant to make a choice between multiple paths in a Journey
 
-For example you would like to offer a Participant a choice between two different paths PATH_A and PATH_B
+For example you would like to offer a Participant a choice between two different paths Path A and Path B
 In order for the Participant to go down one path or another we need to get feedback from the Participant, this can be done many different ways, for example:
-- Activities
-> Response based
-> Query Based
-- Content
-> Signals
-- Messaging
 
+> Messaging
+This is the easiest way to do branching and requires the least setup. You can send a Message to a Participant with Response Options and branch off that, for example the following message "Would you rather receive Path A or Path B" with two Response Options "Path A" and "Path B"
+
+> Activities
+We can ask questions by setting up a Categorical Activity such as "Would you rather receive Path A or Path B" with two categorical options "Path A" and "Path B"
+
+> Content
+A common use case for using content to branch a Journey is assessing if the Participant has read the content or not within a specific timeframe. This can be done by adding one Transition to Path A that uses a signal such as code == `"CONTENT_READ" && identifier == "105"` and then another Time based Transition to Path B set to one day.
+
+Therefore if the content is read within one day of it being sent the Participant will be sent down Path A, but if they do not read the content within one day they will be sent down Path B
 
 ### 3. Subjourneys.
 Common use case: You want to split a Journey into multiple smaller parts 
