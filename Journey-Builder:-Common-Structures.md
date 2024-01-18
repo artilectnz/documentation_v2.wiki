@@ -77,8 +77,4 @@ Another example is intervening based on the answer to a recurring activity
 
 Here you can see the Journey never ends as you always return to the waiting state
 
-### 5. Advanced Loops - Responding to activities.
-***
-Common use case: You want to do different actions based on a Participants response to an Card
-
 
