@@ -1,4 +1,4 @@
-Designing well made Journeys. There are a number of repeatable patterns that you can use to make your Journeys more effective.
+Designing well structured Journeys. There are a number of repeatable patterns that you can use to make your Journeys more effective.
 
 ### 1. Linear Journeys.
 Common use case: You have a series of Cards or Messages that you want to send to your participants one after another
@@ -22,7 +22,6 @@ Lets see what that looks like in the Journey Builder:
 <Screenshot>
 
 ### 2. Branching.
-
 ***
 Common use case: You want the participant to make a choice between multiple paths in a Journey
 
@@ -45,27 +44,41 @@ A common use case for using content to branch a Journey is assessing if the Part
 Therefore if the content is read within one day of it being sent the Participant will be sent down `Path A`, but if they do not read the content within one day they will be sent down `Path B`
 
 ### 3. Subjourneys.
+***
 Common use case: You want to split a Journey into multiple smaller parts 
 
 In order to compartmentalise different parts of a Journey it is good practice to create multiple smaller Journeys rather than one large one.
 But doing this means that you need to be able to start one Journey from another Journey.
 We can do this via attaching one Journey onto a Transition.
 
-### 4. Advanced Subjourneys - Asking if a participant would like to enrol.
-Common use case: You want a Participant to have autonomy over if they continue with a Journey 
-
-
-### 5. Advanced Subjourneys - Branching.
-Common use case: You want a Participant to be able to choose between multiple Subjourneys
-
-
-### 6. Loops.
+### 4. Loops.
+***
 Common use case: You want a Participant to keep repeating the same action
 
-### 7. Breaking Loops.
-Common use case: You want to specify when a Participant can stop repeating the same action
+You can achieve this by creating a circular pattern of Interactions and Transitions. 
+For example you if you want to send a user Content once per month:
 
-### 8. Advanced Loops - Responding to activities.
+- START
+- Send Content
+- Wait one month
+- Send Content
+- etc.
+
+As you can see you only need two Interactions to manage this, a START Interaction and another Interaction with a transition that waits one month then sends the content and returns the Participant to the start of the Journey
+
+Another example is intervening based on the answer to a recurring activity
+
+- START
+- Send Recurring Activity
+- Wait Until the Participant responds to the activity
+- If the response is a specific value, send content
+- Wait Until the Participant responds to the activity
+- etc.
+
+Here you can see the Journey never ends as you always return to the waiting state
+
+### 5. Advanced Loops - Responding to activities.
+***
 Common use case: You want to do different actions based on a Participants response to an Card
 
 
