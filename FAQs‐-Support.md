@@ -10,7 +10,7 @@ Then notify that participant to re-register
 1. have they entered their phone number correctly?  Sometimes people mistype and that causes the problem
 2. if they everything stacks up, then I would go and delete their record, and ask them to try again
 3. if that fails (and they still cant sign on) I would try and create the record for them, and ask them to sign in using their cell phone while we are on the phone together
-4. if that fails, submit a support request
+4. if that fails, submit a support request [here](https://artilect.atlassian.net/servicedesk/customer/portal/8/group/45/create/111) 
 
 ### I cant find the App in the App Store
 Ask them to check if their App store account is in the country in which they are currently located. Some people might belong to a UK App Store even though they are living in Australia now. 
