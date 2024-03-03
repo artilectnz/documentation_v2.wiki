@@ -33,7 +33,7 @@ i.e.
 where identifier is the card ID, 
 
 
-values.measure_code (in caps) specifies the measure you are listening for, and 
+values.measure_code (in caps) specifies the Measure Code (see below) you are listening for, and 
 
 ![image](https://github.com/artilectnz/documentation_v2/assets/94021439/6a70289d-9823-4630-9302-9c159f5f0d39)
 
