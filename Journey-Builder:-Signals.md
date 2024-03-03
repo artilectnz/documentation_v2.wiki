@@ -27,7 +27,7 @@ code == "ACTIVITY_REPORTED" && identifier == "62" && values.COGNITIVE_DEFUSION =
 
 where
 
-code == "ACTIVITY_REPORTED" && identifier == "[PreviousCardID]" && values.[Measure_Code] == "[Category]"
+code == "ACTIVITY_REPORTED" && identifier == "[PreviousCardID]" && values.[Measure_Code] == "[Variable]"
 
 i.e. 
 where identifier is the card ID, 
