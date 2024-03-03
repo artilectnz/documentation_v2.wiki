@@ -24,8 +24,11 @@ The ACTIVITY_REPORTED keyword is used to 'listen' for an activity, and the value
 The syntax for listening for an activity is:
 
 code == "ACTIVITY_REPORTED" && identifier == "62" && values.COGNITIVE_DEFUSION == "mostly"
+
 where
+
 code == "ACTIVITY_REPORTED" && identifier == "[PreviousCardID]" && values.[Measure_Code] == "[Category]"
+
 i.e. 
 where identifier is the card ID, 
 values.measure_code (in caps) specifies the measure you are listening for, and 
