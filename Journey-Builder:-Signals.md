@@ -24,7 +24,14 @@ The ACTIVITY_REPORTED keyword is used to 'listen' for an activity, and the value
 The syntax for listening for an activity is:
 
 code == "ACTIVITY_REPORTED" && identifier == "62" && values.COGNITIVE_DEFUSION == "mostly"
-where identifier is the card ID, values.measure_name (in caps) specifies the measure you are listening for, and =="variable" is the value that drives the next intervention.
+where
+code == "ACTIVITY_REPORTED" && identifier == "[PreviousCardID]" && values.[Measure_Code] == "[Category]"
+i.e. 
+where identifier is the card ID, 
+values.measure_code (in caps) specifies the measure you are listening for, and 
+![image](https://github.com/artilectnz/documentation_v2/assets/94021439/6a70289d-9823-4630-9302-9c159f5f0d39)
+
+=="variable" is the value that drives the next intervention.
 
 ### 3. SCORES use case.
 
