@@ -20,7 +20,7 @@ Activities are built on top of Measure Groups, which are combinations of Measure
 
 Lets illustrate some activities:
 
-### Simple
+### Simple Activities
 An Activity is Walking 30 mins a day. 
 The measure is Walking Duration (numeric, unit = mins)
 
@@ -38,7 +38,7 @@ Measure group is
 ![image](https://github.com/artilectnz/documentation_v2/assets/94021439/8c377ef9-bbb2-4311-bd81-d9e4044ff8dc)
 
 
-### Measure Groups with Scores
+### Activities with multiple measures in a Measure Groups
 In the cases above, the measure group is simply a duplicate of the measure. In more complex cases, some customers may wish to measure more complex behaviours, and create scores for those activities, in order to make them interpretable. The case below illustrates a behaviour of completing a scored PROM, the PHQ-2
 
 An Activity is PHQ-2
