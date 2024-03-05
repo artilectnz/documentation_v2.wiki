@@ -12,11 +12,11 @@ are measured, for instance:
 * how long did it take (mins)
 * how far did I go (steps / kms / miles)
 * how difficult was it (likert scale 0-5)
-* did it take it? (taken / missed)
+* did I take it? (taken / missed)
 * how many reps and sets (numeric, one for reps, one for sets)
 
 So how are Activities utilised in Intervengine?
-Activities are built on top of Measure Groups, which are built on top of a measure. Each measure is articulated above. A measure is not (for instance) minutes, it is walking duration (minutes is just the unit). A measure articulates what is being measured, so that it can be interpreted (for instance a journey can interpret how many minutes walking and provide encouragement or recognition). 
+Activities are built on top of Measure Groups, which are combinations of Measures. A measure articulates what is being measured, so that it can be interpreted (for instance a journey can interpret how many minutes walking and provide encouragement or recognition). 
 
 Lets illustrate some activities:
 
