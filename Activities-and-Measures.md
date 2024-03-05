@@ -32,8 +32,9 @@ An Activity is Completing My Bedtime Routine
 ![image](https://github.com/artilectnz/documentation_v2/assets/94021439/e8538e33-f035-48e3-a05b-bf5a66cfbe89)
 
 ## Measure Groups
-An activity of Walking 30 mins a day, and recording exercise intensity
-Measure group is
+An activity of Walking 30 mins a day, and recording exercise intensity. In this case the Measure Group contains 2 Measures: 
+Minutes
+Intensity
 
 ![image](https://github.com/artilectnz/documentation_v2/assets/94021439/8c377ef9-bbb2-4311-bd81-d9e4044ff8dc)
 
