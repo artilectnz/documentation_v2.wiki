@@ -4,6 +4,38 @@ Take a look at Activities, and the kind of experiences you might like to create 
 
 ## Activities:
 
+Activities are:
+- like habits - they are the behaviours are person wants to do, so that they can achieve a goal 
+- scheduled, at times of the day, days of the week
+- are measured, for instance:
+* did I do it?  (i.e. Yes / No)
+* how long did it take (mins)
+* how far did I go (steps / kms / miles)
+* how difficult was it (likert scale 0-5)
+* how many reps and sets (numeric, one for reps, one for sets)
+
+So how are Activities utilised in Intervengine?
+Activities are built on top of Measure Groups, which are built on top of a measure. Each measure is articulated above. A measure is not (for instance) minutes, it is walking duration (minutes is just the unit). A measure articulates what is being measured, so that it can be interpreted (for instance a journey can interpret how many minutes walking and provide encouragement or recognition). 
+
+Lets illustrate some activities:
+
+An Activity is Walking 30 mins a day. 
+The measure is Walking Duration (numeric, unit = mins)
+
+An Activity is Taking Medicine
+The measure is Taken / Missed (categoric)
+
+In these cases, the measure group is simply the measure. In more complex cases, some customers may wish to measure more complex behaviours, and create scores for those activities. The case below illustrates a behaviour of completing a PROM, the PHQ-2
+
+An Activity is PHQ-2
+The measure group is PHQ-2
+The measures are "Little Interest or pleasure in doing things" (categoric: not at all (0), several days (1), more than half the days (2), nearly every day(3)), "Feeling down, depressed or hopeless" (categoric, as above).  
+This activity can be scored, being the sum of each measure. Multiple scoring strategies are possible. 
+
+
+
+
+
 
 
 
