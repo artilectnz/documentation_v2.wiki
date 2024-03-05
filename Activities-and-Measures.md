@@ -27,6 +27,10 @@ The measure is Walking Duration (numeric, unit = mins)
 An Activity is Taking Medicine
 The measure is Taken / Missed (categoric)
 
+An Activity is Completing My Bedtime Routine
+![image](https://github.com/artilectnz/documentation_v2/assets/94021439/6ea08e15-fd1d-4ef2-903a-d22b85b72626)
+
+
 ### Complex
 In the cases above, the measure group is simply a duplicate of the measure. In more complex cases, some customers may wish to measure more complex behaviours, and create scores for those activities, in order to make them interpretable. The case below illustrates a behaviour of completing a scored PROM, the PHQ-2
 
