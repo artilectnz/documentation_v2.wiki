@@ -19,17 +19,21 @@ Activities are built on top of Measure Groups, which are built on top of a measu
 
 Lets illustrate some activities:
 
+### Simple
 An Activity is Walking 30 mins a day. 
 The measure is Walking Duration (numeric, unit = mins)
 
 An Activity is Taking Medicine
 The measure is Taken / Missed (categoric)
 
-In these cases, the measure group is simply the measure. In more complex cases, some customers may wish to measure more complex behaviours, and create scores for those activities. The case below illustrates a behaviour of completing a PROM, the PHQ-2
+### Complex
+In the cases above, the measure group is simply a duplicate of the measure. In more complex cases, some customers may wish to measure more complex behaviours, and create scores for those activities, in order to make them interpretable. The case below illustrates a behaviour of completing a scored PROM, the PHQ-2
 
 An Activity is PHQ-2
 The measure group is PHQ-2
-The measures are "Little Interest or pleasure in doing things" (categoric: not at all (0), several days (1), more than half the days (2), nearly every day(3)), "Feeling down, depressed or hopeless" (categoric, as above).  
+The measures are:
+- "Little Interest or pleasure in doing things" (categoric: not at all (0), several days (1), more than half the days (2), nearly every day(3)), 
+- "Feeling down, depressed or hopeless" (categoric, as above).  
 This activity can be scored, being the sum of each measure. Multiple scoring strategies are possible. 
 
 
