@@ -5,9 +5,9 @@ Take a look at Activities, and the kind of experiences you might like to create 
 ## Activities:
 
 Activities are:
-- like habits - they are the behaviours are person wants to do, so that they can achieve a goal 
-- scheduled, at times of the day, days of the week
-- are measured, for instance:
+like habits - they are the behaviours are person wants to do, so that they can achieve a goal,
+scheduled, at times of the day, days of the week,
+are measured, for instance:
 * did I do it?  (i.e. Yes / No)
 * how long did it take (mins)
 * how far did I go (steps / kms / miles)
