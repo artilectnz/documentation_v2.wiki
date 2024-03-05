@@ -12,6 +12,7 @@ are measured, for instance:
 * how long did it take (mins)
 * how far did I go (steps / kms / miles)
 * how difficult was it (likert scale 0-5)
+* did it take it? (taken / missed)
 * how many reps and sets (numeric, one for reps, one for sets)
 
 So how are Activities utilised in Intervengine?
