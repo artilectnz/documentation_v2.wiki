@@ -28,6 +28,7 @@ An Activity is Taking Medicine
 The measure is Taken / Missed (categoric)
 
 An Activity is Completing My Bedtime Routine
+
 ![image](https://github.com/artilectnz/documentation_v2/assets/94021439/6ea08e15-fd1d-4ef2-903a-d22b85b72626)
 
 
