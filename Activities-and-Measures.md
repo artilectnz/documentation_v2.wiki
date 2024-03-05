@@ -38,15 +38,15 @@ Measure group is
 ![image](https://github.com/artilectnz/documentation_v2/assets/94021439/8c377ef9-bbb2-4311-bd81-d9e4044ff8dc)
 
 
-### Activities with multiple measures in a Measure Groups
-In the cases above, the measure group is simply a duplicate of the measure. In more complex cases, some customers may wish to measure more complex behaviours, and create scores for those activities, in order to make them interpretable. The case below illustrates a behaviour of completing a scored PROM, the PHQ-2
+### Measure Groups with Scores
+In more complex cases, scores can be created for those activities, in order to make them more interpretable. The case below illustrates a behaviour of completing a scored PROM, the PHQ-2
 
 An Activity is PHQ-2
 The measure group is PHQ-2
 The measures are:
 - "Little Interest or pleasure in doing things" (categoric: not at all (0), several days (1), more than half the days (2), nearly every day(3)), 
 - "Feeling down, depressed or hopeless" (categoric, as above).  
-This activity can be scored, being the sum of each measure. Multiple scoring strategies are possible. 
+This activity can be scored, in this case the sum of each measure. Multiple scoring strategies are possible. 
 
 
 
