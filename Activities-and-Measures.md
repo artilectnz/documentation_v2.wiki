@@ -29,13 +29,13 @@ The measure is Taken / Missed (categoric)
 
 An Activity is Completing My Bedtime Routine
 
-![image](https://github.com/artilectnz/documentation_v2/assets/94021439/6ea08e15-fd1d-4ef2-903a-d22b85b72626)
+![image](https://github.com/artilectnz/documentation_v2/assets/94021439/e8538e33-f035-48e3-a05b-bf5a66cfbe89)
 
 ## Measure Groups
 An activity of Walking 30 mins a day, and recording exercise intensity
 Measure group is
 
-![image](https://github.com/artilectnz/documentation_v2/assets/94021439/b19d547e-7db2-4154-8981-f8d85ebfe992)
+![image](https://github.com/artilectnz/documentation_v2/assets/94021439/8c377ef9-bbb2-4311-bd81-d9e4044ff8dc)
 
 
 ### Measure Groups with Scores
