@@ -31,6 +31,13 @@ An Activity is Completing My Bedtime Routine
 
 ![image](https://github.com/artilectnz/documentation_v2/assets/94021439/6ea08e15-fd1d-4ef2-903a-d22b85b72626)
 
+## Multiple Measures
+An activity of Walking 30 mins a day, and recording exercise intensity
+Measure group is
+
+![image](https://github.com/artilectnz/documentation_v2/assets/94021439/b19d547e-7db2-4154-8981-f8d85ebfe992)
+
+
 
 ### Complex
 In the cases above, the measure group is simply a duplicate of the measure. In more complex cases, some customers may wish to measure more complex behaviours, and create scores for those activities, in order to make them interpretable. The case below illustrates a behaviour of completing a scored PROM, the PHQ-2
