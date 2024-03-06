@@ -11,3 +11,9 @@ The important part of the card setup is ensuring the response type is appropriat
 It gets more complex if you have categorical or numeric range values you want presented on the card. 
 
 ## Numeric range input
+
+Consider the activity following, which asks participants to measure their exercise intensity on the Borg Scale (10-point version)
+
+![image](https://github.com/artilectnz/documentation_v2/assets/94021439/7def66c4-8891-4b3c-9f93-d7536589735b)
+
+We can see that from a configuration perspective, we want to card to render the scale on a 0-10 point range, with a default value of 3.  The description field is used to provide guidance on answering the question. 
