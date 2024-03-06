@@ -29,3 +29,12 @@ It is important the each measure is formatted appropriately. Note, minutes walke
 
 ## Categorical input
 
+In the case below, an activity is being used to have participants self-direct to enrol in Journeys. It is important in this case to determine whether participants can pick 1 or more buttons on the card.
+
+![image](https://github.com/artilectnz/documentation_v2/assets/94021439/5fc697d7-3e9b-4e1f-b10b-acacf2419dc4)
+
+The mechanism for controlling the number of buttons that a 'pickable' is 
+
+![image](https://github.com/artilectnz/documentation_v2/assets/94021439/0f0fa306-a8af-47ed-9b88-eb08abdf1bdf)
+
+Selecting a min and max of 1 means only one button is pickable. It also means a Done button does not need to appear. If the max number were > 1, then a done button would appear under the choices, so a participant can complete the card. 
