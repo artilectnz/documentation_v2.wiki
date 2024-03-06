@@ -40,14 +40,20 @@ Intensity
 
 
 ### Measure Groups with Scores
-In more complex cases, scores can be created for those activities, in order to make them more interpretable. The case below illustrates a behaviour of completing a scored PROM, the PHQ-2
+In more complex cases, scores can be created for those activities, in order to make them more interpretable. The case below illustrates a behaviour of completing a scored PROM, the WHO-5
 
-An Activity is PHQ-2
-The measure group is PHQ-2
+An Activity is Wellbeing WHO-5
+The measure group is WHO5 rating
 The measures are:
-- "Little Interest or pleasure in doing things" (categoric: not at all (0), several days (1), more than half the days (2), nearly every day(3)), 
-- "Feeling down, depressed or hopeless" (categoric, as above).  
-This activity can be scored, in this case the sum of each measure. Multiple scoring strategies are possible. 
+- I have felt cheerful and in good spirits (numeric)
+- I have felt calm and relaxed
+- I have felt active and vigorous
+- I woke up feeling fresh and rested
+- Things have interested me daily  
+This activity has be scored, in this case the sum of each measure, multipled x 4 (to create a total /100). Multiple scoring strategies are possible. 
+
+![image](https://github.com/artilectnz/documentation_v2/assets/94021439/113ab2d0-b23b-454e-9928-837702706b7a)
+
 
 
 
