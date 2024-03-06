@@ -6,4 +6,8 @@ Lets looks at simple configurations for Activity cards:
 
 ![image](https://github.com/artilectnz/documentation_v2/assets/94021439/441b7222-540d-45d8-9a33-71e13916e645)
 
-The important 
+The important part of the card setup is ensuring the response type is appropriately setup. In the case above, because the response type is Boolean (yes / no) the buttons on the card will be automatically rendered. 
+
+It gets more complex if you have categorical or numeric range values you want presented on the card. 
+
+## Numeric range input
