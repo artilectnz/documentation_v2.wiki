@@ -27,7 +27,7 @@ The measure is Walking Duration (numeric, unit = mins)
 An Activity is Taking Medicine
 The measure is Taken / Missed (categoric)
 
-An Activity is Completing My Bedtime Routine
+An Activity is Completing My Bedtime Routine, the Measure Group: Change My Environment, the Measure: Adherence
 
 ![image](https://github.com/artilectnz/documentation_v2/assets/94021439/e8538e33-f035-48e3-a05b-bf5a66cfbe89)
 
