@@ -17,3 +17,15 @@ Consider the activity following, which asks participants to measure their exerci
 ![image](https://github.com/artilectnz/documentation_v2/assets/94021439/7def66c4-8891-4b3c-9f93-d7536589735b)
 
 We can see that from a configuration perspective, we want to card to render the scale on a 0-10 point range, with a default value of 3.  The description field is used to provide guidance on answering the question. 
+
+## Multi-measure input
+
+Consider the activity following, which captures minutes walked, and exercise intensity:
+
+![image](https://github.com/artilectnz/documentation_v2/assets/94021439/71ffa24a-e845-4501-a901-4f995f1981ee)
+
+It is important the each measure is formatted appropriately. Note, minutes walked could be captured using a slider by changing the response type to Numeric Range. 
+
+
+## Categorical input
+
