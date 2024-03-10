@@ -4,6 +4,7 @@ Lets explore some of the signal types you might want to use:
 1. **READ**: when a participant reads a card, this can be used as a signal to trigger the next card to be presented. This is great for progressive content cards:
 2. **ACTIVITY**: when a participant completes an activity, the response can be interpreted and create feedback.
 3. **SCORES**: when a participant answers a scored activity ie PROMs instrument, the overall score or answers can be interpreted to drive a tailored interaction
+4. **TAGS and EXTRAS**: when a participant has a tag assigned, then trigger a transition between Journey interactions.
 
 In each case, there is a specific syntax to be used. Lets start simple, and work our way from there.
 
