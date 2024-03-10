@@ -74,3 +74,6 @@ extras.EXTRA_B.attribute_1  > 0 is to test agains JSON attributes. In this case 
 
 As can be seen above, Boolean logic applies for nested comparisons, i.e. if you want to make a comparison you can do so inside brackets ( ).
 
+###5. Assigning Tags use case.
+
+Coming soon!
