@@ -54,4 +54,21 @@ where identifier is the card ID = 164 (see the URL below, when you open a card t
 
 ![image](https://github.com/artilectnz/documentation_v2/assets/94021439/b7c3a777-236d-4d01-a248-28edd599943f)
 
+###4. Tags use case.
+
+The signals syntax allows for a Journey Configurator to 'listen' for Tags or Participant extras as part of a trigger / transition.
+
+The correct syntax includes:
+
+code == "ACTIVITY_REPORTED" && identifier == "1" && values.IMPORTED_SLEEP_AREAS == "Short Meditation" && ( tags.TAG_A == true && tags.TAG_B == false ) && groups.GROUP_A == true && extras.EXTRA_A == "A" && extras.EXTRA_B.attribute_1 > 0 
+
+Lets explore that in more depth:
+tags.TAG_A == true && tags.TAG_B == false means that the rule will be passed if the target participant has TAG_A but not TAG_B  
+
+extras.EXTRA_A == "A" is a simple string match for the EXTRA_A which is a simple string type. 
+
+extras.EXTRA_B.attribute_1  > 0 is to test agains JSON attributes. In this case JSON value for EXTRA_B could be 
+{ "attribute_1": 1 } 
+
+As can be seen above, Boolean logic applies for nested comparisons, i.e. if you want to make a comparison you can do so inside brackets ( ).
 
