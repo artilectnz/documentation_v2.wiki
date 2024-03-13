@@ -16,3 +16,6 @@ We've made it so you can navigate based on what you want to do. Click the link t
 
 The features of the platform are built to create participant experiences. Those experiences are illustrated here:
 - [Participant experiences](https://github.com/artilectnz/documentation_v2/wiki/Participant-Experience)
+
+Want a tour of how to build participant experiences?  If you do, we have a demo system with examplar Journeys that have been validated.
+1. If you aren't already setup on demo, click [here](https://artilect.atlassian.net/servicedesk/customer/portal/8/group/44) to request a login, and download the Intervengine app from the [App Store](https://apps.apple.com/us/app/intervengine/id6468635522) or [Google Play Store](https://play.google.com/store/apps/details?id=nz.co.artilect.intervengine.demo) 
