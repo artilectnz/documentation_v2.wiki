@@ -10,7 +10,7 @@ This WIKI is a resource to help you navigate and understand the Intervengine Pla
 We've made it so you can navigate based on what you want to do. Click the link that suits you:
 - [Build Content](https://github.com/artilectnz/documentation_v2/wiki/Building-Content)
 - [Add Surveys or PROMs](https://github.com/artilectnz/documentation_v2/wiki/Surveys)
-- Add Activities & Measures
+- [Activities and Measures](https://github.com/artilectnz/documentation_v2/wiki/Activities-and-Measures)
 - [Build Journeys](https://github.com/artilectnz/documentation_v2/wiki/Journey-Builder-Overview)
 - [Do Coaching](https://github.com/artilectnz/documentation_v2/wiki/Coaching-basics)
 
