@@ -74,7 +74,7 @@ extras.EXTRA_B.attribute_1  > 0 is to test agains JSON attributes. In this case 
 
 As can be seen above, Boolean logic applies for nested comparisons, i.e. if you want to make a comparison you can do so inside brackets ( ).
 
-### 5. Assigning Tags use case.
+### 5. Listening for Tags & Groups being added use case.
 
 PARTICIPANT_TAG_ADDED, PARTICIPANT_TAG_REMOVED, PARTICIPANT_GROUP_ADDED and PARTICIPANT_GROUP_REMOVED have been registered as a signal code.
 
