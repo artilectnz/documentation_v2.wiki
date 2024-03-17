@@ -56,7 +56,7 @@ where identifier is the card ID = 164 (see the URL below, when you open a card t
 
 ![image](https://github.com/artilectnz/documentation_v2/assets/94021439/b7c3a777-236d-4d01-a248-28edd599943f)
 
-###4. Tags use case.
+### 4. Tags use case.
 
 The signals syntax allows for a Journey Configurator to 'listen' for Tags or Participant extras as part of a trigger / transition.
 
