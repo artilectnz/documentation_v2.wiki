@@ -78,11 +78,7 @@ As can be seen above, Boolean logic applies for nested comparisons, i.e. if you 
 
 PARTICIPANT_TAG_ADDED, PARTICIPANT_TAG_REMOVED, PARTICIPANT_GROUP_ADDED and PARTICIPANT_GROUP_REMOVED have been registered as a signal code.
 
-*please note that PARTICIPANT_EXTRA_ADDED and PARTICIPANT_EXTRA_REMOVED are not available yet.
-eg)
-
-
-
-
 code == "PARTICIPANT_TAG_ADDED" && values.TAG_A == "true"
 
+*please note that PARTICIPANT_EXTRA_ADDED and PARTICIPANT_EXTRA_REMOVED are not available yet.
+eg)
