@@ -82,3 +82,10 @@ code == "PARTICIPANT_TAG_ADDED" && values.TAG_A == "true"
 
 *please note that PARTICIPANT_EXTRA_ADDED and PARTICIPANT_EXTRA_REMOVED are not available yet.
 
+### 6. Assigning tags
+
+A tag can be assigned as part of a Journey.  When selecting the intervention type, select the Tag you want to assign, and it will be assigned as a result of the Intervention running. 
+
+<img width="821" alt="image" src="https://github.com/artilectnz/documentation_v2/assets/94021439/a0645997-befb-4247-8283-b0d1e5324c68">
+
+
