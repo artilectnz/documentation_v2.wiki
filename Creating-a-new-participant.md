@@ -21,12 +21,14 @@ Goto the portal ([demo portal link](https://demoie2-staging.web.app/))
 ![image](https://github.com/artilectnz/documentation_v2/assets/94021439/ca2721cd-7ccd-40c4-a4d4-5f04ed6770e8)
 
 > Create
+
 ![image](https://github.com/artilectnz/documentation_v2/assets/94021439/c5e7426e-b0cb-4a23-9b3a-3d90c95df47d)
 
 Add in the details of the new participant. 
+
 ![image](https://github.com/artilectnz/documentation_v2/assets/94021439/cf3ade9c-64d6-4b86-ab0a-8a0bd6ce7467)
 
-and click save
+and click SAVE
 
 
 
@@ -34,4 +36,9 @@ and click save
 - If the cell phone / mobile number is already in use, by either a coach account, or an already registered user, a new participant cannot be added
 - If the email address is already in use, by either a coach account, or an already registered user, a new participant cannot be added
 
-The best way to manage the problem of duplicate emails or mobile numbers is to 
+The best way to manage the problem of duplicate emails or mobile numbers is to:
+- Go to the portal, and edit/change the mobile phone number/email address of the coach (if that is the cause of the duplicate)
+- Go to the portal, and edit/change the mobile phone number/email address of the participant (if that is the cause of the duplicate)
+
+
+
