@@ -1,3 +1,5 @@
+Surveys are being depricated (removed). Instead of using surveys to create a PROM or questionnaire, use Activities instead. 
+
 Setting up your first survey
 
 https://www.loom.com/share/33cc1626d96b4b6285c33e3f7d2983b4
