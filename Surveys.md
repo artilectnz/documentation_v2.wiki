@@ -1,4 +1,4 @@
-Surveys are being depricated (removed). Instead of using surveys to create a PROM or questionnaire, use Activities instead. 
+Surveys are being depricated (removed). Instead of using surveys to create a PROM or questionnaire, use Activities instead ([Setting up PROMs using activities](https://github.com/artilectnz/documentation_v2/wiki/Activities-and-Measures#measure-groups-with-scores). 
 
 Setting up your first survey
 
