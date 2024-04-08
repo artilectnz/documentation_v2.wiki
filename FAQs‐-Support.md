@@ -1,3 +1,6 @@
+### I work in a corporate office on the wifi, and I cant use the App to register myself as a participant
+If this problem occurs, its most likely that the APIs the power the app have not been whitelisted by the companies information security/networking team. This can be fixed by asking the network support team to whitelist the intervengine.io domain.
+
 ### I have an iPhone, but can't figure out how to get it to share Apple Health data
 Go to Health > Sharing > Apps and Services > {Your App Name} and select which fields of data you want to share
 
