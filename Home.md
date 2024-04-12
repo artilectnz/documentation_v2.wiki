@@ -9,7 +9,7 @@ This WIKI is a resource to help you navigate and understand the Intervengine Pla
 
 We've made it so you can navigate based on what you want to do. Click the link that suits you:
 - [Build Content](https://github.com/artilectnz/documentation_v2/wiki/Building-Content) or [watch the video](https://github.com/artilectnz/documentation_v2/wiki/Building-Content-Tutorial)
-- [Activities and Measures](https://github.com/artilectnz/documentation_v2/wiki/Activities-and-Measures)
+- [Activities and Measures](https://github.com/artilectnz/documentation_v2/wiki/Activities-and-Measures) or [watch the video](https://www.loom.com/share/a22656f4976243578fdf31f85134ba8f?sid=ea60595c-04ee-48cc-8ab7-da3297396928)
 - [Build Journeys](https://github.com/artilectnz/documentation_v2/wiki/Journey-Builder-Overview)
 - [Do Coaching](https://github.com/artilectnz/documentation_v2/wiki/Coaching-basics)
 
