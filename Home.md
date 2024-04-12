@@ -10,7 +10,7 @@ This WIKI is a resource to help you navigate and understand the Intervengine Pla
 We've made it so you can navigate based on what you want to do. Click the link that suits you:
 - [Build Content](https://github.com/artilectnz/documentation_v2/wiki/Building-Content) or [watch the video](https://github.com/artilectnz/documentation_v2/wiki/Building-Content-Tutorial)
 - [Activities and Measures](https://github.com/artilectnz/documentation_v2/wiki/Activities-and-Measures) or [watch the video](https://www.loom.com/share/a22656f4976243578fdf31f85134ba8f?sid=ea60595c-04ee-48cc-8ab7-da3297396928)
-- [Build Journeys](https://github.com/artilectnz/documentation_v2/wiki/Journey-Builder-Overview)
+- [Build Journeys](https://github.com/artilectnz/documentation_v2/wiki/Journey-Builder-Overview) or [watch the video](https://www.loom.com/share/94e9a8e168994d67bd8a4c8fc6c0019a?sid=ec0578af-a0a4-4852-bd76-69dcb9865b09)
 - [Do Coaching](https://github.com/artilectnz/documentation_v2/wiki/Coaching-basics)
 
 The features of the platform are built to create participant experiences. Those experiences are illustrated here:
