@@ -2,6 +2,8 @@
 
 Take a look at Activities, and the kind of experiences you might like to create in the first section of [Participant experiences](https://github.com/artilectnz/documentation_v2/wiki/Participant-Experience).
 
+Prefer a video tutorial - [check it out here](https://www.loom.com/share/a22656f4976243578fdf31f85134ba8f?sid=ea60595c-04ee-48cc-8ab7-da3297396928)
+
 ## Activities:
 
 Activities are:
