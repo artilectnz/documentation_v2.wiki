@@ -2,6 +2,8 @@ OK - we've set this out to suit your style. If you like to learn by doing, start
 
 ## [Tutorial](https://github.com/artilectnz/documentation_v2/wiki/Journey-Tutorial)
 
+https://www.loom.com/share/94e9a8e168994d67bd8a4c8fc6c0019a?sid=ec0578af-a0a4-4852-bd76-69dcb9865b09
+
 Or, if you prefer the details first, here are the definitions:
 
 ## Journey:
