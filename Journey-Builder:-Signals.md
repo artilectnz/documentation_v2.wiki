@@ -88,4 +88,4 @@ A tag can be assigned as part of a Journey.  When selecting the intervention typ
 
 <img width="821" alt="image" src="https://github.com/artilectnz/documentation_v2/assets/94021439/a0645997-befb-4247-8283-b0d1e5324c68">
 
-
+Want to see how Tags can be used to personalise Journeys? Check on this example Journey in the Demo instance, which shows how we use Tags as a means to personalise reminder channel. https://demoie2-staging.web.app/#/ie_programmes/104/show
