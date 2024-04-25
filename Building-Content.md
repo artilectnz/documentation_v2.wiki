@@ -39,7 +39,7 @@ You can either:
 ### Embed a video in Content
 Want to embed video inside your content?  You can for youtube videos, the syntax is:
 
-"<youtube src="https://www.youtube.com/watch?v=video_id" label="Optional label" />"
+"'<youtube src="https://www.youtube.com/watch?v=video_id" label="Optional label" />'"
 
 When you're done, your draft content includes images (or other assets). You can re-order these (within sections) by dragging and dropping on the 6 dots.
 ![image](https://github.com/artilectnz/documentation_v2/assets/94021439/7aeed21c-5d21-4ed4-a228-5bfaef186977)
