@@ -80,6 +80,11 @@ PARTICIPANT_TAG_ADDED, PARTICIPANT_TAG_REMOVED, PARTICIPANT_GROUP_ADDED and PART
 
 code == "PARTICIPANT_TAG_ADDED" && values.TAG_A == "true"
 
+Another way of doing this is:
+tags.TAG_CODE == "true"
+![image](https://github.com/artilectnz/documentation_v2/assets/94021439/ce7601ff-d985-4dc4-add4-be714a46f17b)
+
+
 *please note that PARTICIPANT_EXTRA_ADDED and PARTICIPANT_EXTRA_REMOVED are not available yet.
 
 ### 6. Assigning tags
