@@ -4,7 +4,7 @@ There are two ways to do this:
 ### 1. Youtube
 
 Use the following syntax to embed a Youtube video into a page:
-<youtube src="https://youtube.com/watch?v=video_id" />
+"<youtube src="https://youtube.com/watch?v=video_id" />"
 
 ### 2. Other video sources, like Contentful for instance
 
