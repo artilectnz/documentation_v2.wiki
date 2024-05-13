@@ -4,6 +4,7 @@ There are two ways to do this:
 ### 1. Youtube
 
 Use the following syntax to embed a Youtube video into a page:
+
 youtube src="https://youtube.com/watch?v=video_id" (be sure to put < and /> signs either side as below)
 ![image](https://github.com/artilectnz/documentation_v2/assets/94021439/c26e777d-afac-419e-98f6-d42ce45e3db7)
 
