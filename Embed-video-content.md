@@ -5,4 +5,4 @@ Want to embed video inside your content?  You can for youtube videos, the syntax
 
 To embed another video source, use the syntax 
 
-`<`video srv="https://link" \`>`
+`<video srv="https://link" />`
