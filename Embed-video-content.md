@@ -5,6 +5,8 @@ Want to embed video inside your content?  You can for youtube videos, the syntax
 
 `<youtube src="https://link" />`
 
+Note: youtube videos will autoplay.
+
 To embed another video source, use the syntax 
 
 `<video src="https://link" />`
